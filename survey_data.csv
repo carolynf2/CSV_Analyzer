@@ -1,0 +1,501 @@
+response_date,response_id,overall_satisfaction,product_quality_rating,customer_service_rating,value_for_money_rating,nps_score,age_group,gender,purchase_frequency,feedback_comments
+2025-07-27,R0001,2,1,4,2,0,26-35,Female,First time,Horrible experience
+2025-08-14,R0002,10,10,7,8,7,26-35,Female,Rarely,Good value for money
+2025-08-10,R0003,9,10,7,10,10,36-45,Male,Monthly,Love the quality and design
+2025-08-08,R0004,3,2,6,3,0,18-25,Prefer not to say,First time,Not worth the money
+2025-07-28,R0005,5,3,7,6,6,18-25,Prefer not to say,First time,Could improve in some areas
+2025-07-19,R0006,6,8,4,4,3,26-35,Other,First time,
+2025-07-20,R0007,2,3,1,3,1,26-35,Other,Quarterly,Not worth the money
+2025-07-25,R0008,2,4,4,1,3,26-35,Female,Yearly,Horrible experience
+2025-08-09,R0009,6,4,4,4,5,46-55,Other,First time,Could improve in some areas
+2025-07-19,R0010,6,5,8,7,6,46-55,Female,Quarterly,Could improve in some areas
+2025-07-30,R0011,5,7,5,7,5,36-45,Female,Monthly,"Average product, nothing special"
+2025-07-23,R0012,1,1,1,1,1,56+,Male,Yearly,"Terrible product, avoid"
+2025-07-31,R0013,5,7,8,3,2,56+,Other,Quarterly,It works but has issues
+2025-08-11,R0014,8,6,10,8,9,26-35,Male,Quarterly,
+2025-07-31,R0015,10,9,8,10,8,56+,Male,Rarely,"Great product, very satisfied!"
+2025-08-13,R0016,6,6,4,4,4,56+,Male,First time,
+2025-07-21,R0017,2,4,5,1,0,46-55,Female,Quarterly,Horrible experience
+2025-08-03,R0018,4,6,7,3,3,46-55,Other,Yearly,
+2025-08-02,R0019,2,1,1,1,1,18-25,Female,Rarely,"Poor quality, disappointed"
+2025-07-25,R0020,1,1,1,1,0,18-25,Female,Quarterly,Bad customer service experience
+2025-07-30,R0021,3,5,4,4,1,46-55,Prefer not to say,Monthly,"Terrible product, avoid"
+2025-08-05,R0022,7,8,7,5,4,18-25,Prefer not to say,Quarterly,
+2025-08-13,R0023,4,3,2,6,4,26-35,Prefer not to say,Monthly,Bad customer service experience
+2025-07-20,R0024,2,3,5,4,0,18-25,Male,First time,
+2025-07-20,R0025,4,3,4,5,4,26-35,Prefer not to say,First time,"Poor quality, disappointed"
+2025-08-04,R0026,5,6,4,6,6,46-55,Female,Monthly,"Average product, nothing special"
+2025-07-29,R0027,9,7,10,9,6,18-25,Prefer not to say,Rarely,
+2025-07-31,R0028,3,1,4,1,1,18-25,Male,Monthly,Horrible experience
+2025-08-09,R0029,10,10,7,10,7,46-55,Other,Quarterly,Love the quality and design
+2025-08-09,R0030,5,6,3,5,5,36-45,Male,First time,Could improve in some areas
+2025-08-13,R0031,2,4,1,4,1,26-35,Other,First time,
+2025-08-05,R0032,5,4,5,7,4,56+,Male,Rarely,"Average product, nothing special"
+2025-07-17,R0033,3,3,1,1,4,26-35,Other,Quarterly,Not worth the money
+2025-08-10,R0034,5,7,5,5,2,18-25,Prefer not to say,Quarterly,Neutral experience
+2025-07-23,R0035,3,3,1,4,4,46-55,Male,First time,Bad customer service experience
+2025-07-30,R0036,1,1,2,3,0,46-55,Female,First time,"Poor quality, disappointed"
+2025-07-19,R0037,6,5,8,5,3,36-45,Prefer not to say,Rarely,
+2025-07-18,R0038,4,3,7,3,4,18-25,Female,Quarterly,
+2025-08-03,R0039,4,4,2,2,4,18-25,Prefer not to say,Monthly,"Terrible product, avoid"
+2025-08-05,R0040,5,4,3,3,3,46-55,Other,Quarterly,
+2025-07-17,R0041,5,5,7,7,5,56+,Other,First time,Neutral experience
+2025-08-11,R0042,10,10,7,8,10,46-55,Other,Quarterly,Good value for money
+2025-08-13,R0043,7,9,5,7,4,46-55,Male,Rarely,
+2025-07-30,R0044,4,4,4,2,3,56+,Other,First time,
+2025-08-07,R0045,9,9,10,10,8,46-55,Other,Rarely,Amazing experience overall
+2025-07-26,R0046,7,6,8,9,6,46-55,Male,Quarterly,It works but has issues
+2025-07-22,R0047,10,10,10,10,10,46-55,Prefer not to say,Monthly,"Excellent service, will recommend"
+2025-07-26,R0048,2,2,3,4,1,18-25,Female,Quarterly,Bad customer service experience
+2025-08-12,R0049,1,1,1,2,2,18-25,Prefer not to say,Yearly,
+2025-07-29,R0050,4,5,4,5,2,26-35,Male,First time,
+2025-08-09,R0051,3,5,3,1,4,26-35,Male,Yearly,"Terrible product, avoid"
+2025-07-26,R0052,9,10,10,9,9,56+,Prefer not to say,Rarely,"Excellent service, will recommend"
+2025-07-24,R0053,8,9,7,7,7,56+,Prefer not to say,Monthly,"Great product, very satisfied!"
+2025-07-25,R0054,5,4,4,5,4,56+,Male,Monthly,It works but has issues
+2025-07-25,R0055,3,2,1,4,3,36-45,Prefer not to say,Yearly,"Terrible product, avoid"
+2025-08-04,R0056,10,8,10,10,10,46-55,Male,Quarterly,Amazing experience overall
+2025-07-20,R0057,7,9,9,9,8,26-35,Prefer not to say,Monthly,It works but has issues
+2025-08-16,R0058,7,7,9,8,5,46-55,Female,Rarely,It works but has issues
+2025-07-29,R0059,10,8,7,10,8,46-55,Female,First time,Love the quality and design
+2025-08-10,R0060,8,8,7,9,7,46-55,Other,First time,Good value for money
+2025-08-15,R0061,6,5,8,4,3,18-25,Female,Monthly,
+2025-07-28,R0062,3,2,1,4,0,56+,Female,Yearly,Not worth the money
+2025-08-11,R0063,10,10,10,8,8,36-45,Male,Rarely,Love the quality and design
+2025-07-29,R0064,7,8,9,6,4,56+,Female,First time,Neutral experience
+2025-07-20,R0065,10,8,10,10,7,36-45,Prefer not to say,Quarterly,Love the quality and design
+2025-08-16,R0066,7,8,4,8,6,46-55,Female,Yearly,Could improve in some areas
+2025-07-17,R0067,5,7,8,7,5,46-55,Prefer not to say,Rarely,Okay but could be better
+2025-07-21,R0068,2,2,2,1,2,56+,Prefer not to say,Quarterly,Not worth the money
+2025-08-11,R0069,8,7,7,8,7,36-45,Other,Rarely,"Excellent service, will recommend"
+2025-08-14,R0070,4,5,4,6,2,46-55,Prefer not to say,Yearly,
+2025-08-14,R0071,5,4,5,4,4,56+,Other,Yearly,Neutral experience
+2025-08-03,R0072,9,9,8,10,8,36-45,Other,Monthly,"Excellent service, will recommend"
+2025-08-06,R0073,2,4,5,1,0,26-35,Prefer not to say,Quarterly,
+2025-07-23,R0074,9,10,8,7,7,36-45,Female,Quarterly,"Great product, very satisfied!"
+2025-07-25,R0075,9,8,8,7,6,56+,Other,Monthly,Amazing experience overall
+2025-08-13,R0076,1,3,1,2,1,46-55,Other,Monthly,
+2025-08-08,R0077,8,6,10,6,8,46-55,Male,Rarely,"Great product, very satisfied!"
+2025-08-12,R0078,3,5,2,1,1,18-25,Prefer not to say,Rarely,Horrible experience
+2025-08-09,R0079,9,10,9,10,8,56+,Prefer not to say,Quarterly,"Great product, very satisfied!"
+2025-07-28,R0080,2,1,4,1,1,18-25,Female,Monthly,"Poor quality, disappointed"
+2025-08-11,R0081,1,2,1,3,1,36-45,Male,Monthly,Not worth the money
+2025-07-25,R0082,8,6,10,7,7,56+,Female,Yearly,"Excellent service, will recommend"
+2025-07-27,R0083,3,3,6,2,0,18-25,Female,Quarterly,Horrible experience
+2025-07-18,R0084,5,6,2,6,4,46-55,Other,Rarely,It works but has issues
+2025-08-14,R0085,10,8,10,10,10,36-45,Male,First time,Good value for money
+2025-07-29,R0086,1,1,2,1,0,46-55,Prefer not to say,Quarterly,Horrible experience
+2025-08-03,R0087,8,6,8,8,8,36-45,Other,First time,
+2025-08-06,R0088,7,8,6,8,8,18-25,Prefer not to say,First time,Neutral experience
+2025-08-13,R0089,7,9,10,5,8,46-55,Prefer not to say,First time,Neutral experience
+2025-07-28,R0090,8,9,10,6,6,36-45,Female,Quarterly,Amazing experience overall
+2025-08-13,R0091,1,3,4,1,0,36-45,Male,Rarely,Bad customer service experience
+2025-07-21,R0092,2,3,1,1,2,36-45,Other,Yearly,
+2025-08-01,R0093,4,5,5,3,4,26-35,Female,First time,"Terrible product, avoid"
+2025-08-06,R0094,9,9,10,7,8,36-45,Prefer not to say,Monthly,Amazing experience overall
+2025-08-05,R0095,6,8,9,8,6,46-55,Other,Monthly,
+2025-08-09,R0096,10,10,8,10,7,36-45,Prefer not to say,Yearly,"Excellent service, will recommend"
+2025-08-01,R0097,1,1,2,3,0,18-25,Prefer not to say,First time,"Terrible product, avoid"
+2025-08-16,R0098,3,4,6,2,0,46-55,Other,Quarterly,"Terrible product, avoid"
+2025-07-27,R0099,2,2,5,4,2,36-45,Prefer not to say,Rarely,"Poor quality, disappointed"
+2025-08-09,R0100,5,4,7,3,5,18-25,Male,Yearly,Neutral experience
+2025-07-19,R0101,1,1,1,1,0,36-45,Other,Yearly,Horrible experience
+2025-08-03,R0102,10,9,8,9,7,56+,Prefer not to say,Rarely,Amazing experience overall
+2025-07-18,R0103,10,9,8,10,9,46-55,Other,First time,
+2025-08-02,R0104,5,7,3,3,5,36-45,Other,Yearly,It works but has issues
+2025-07-20,R0105,5,4,5,6,2,26-35,Prefer not to say,Rarely,Neutral experience
+2025-07-25,R0106,5,3,8,6,4,18-25,Male,Rarely,
+2025-07-21,R0107,5,4,6,5,3,26-35,Other,Monthly,"Average product, nothing special"
+2025-08-07,R0108,8,6,9,8,6,18-25,Other,Quarterly,
+2025-08-11,R0109,4,3,7,6,3,56+,Other,Monthly,"Terrible product, avoid"
+2025-07-17,R0110,5,5,8,3,5,18-25,Female,Monthly,
+2025-07-24,R0111,7,9,6,5,7,18-25,Other,Rarely,Neutral experience
+2025-07-26,R0112,5,7,5,5,2,26-35,Prefer not to say,First time,Could improve in some areas
+2025-08-06,R0113,10,9,10,8,10,36-45,Prefer not to say,First time,"Great product, very satisfied!"
+2025-08-07,R0114,8,6,5,7,9,26-35,Prefer not to say,Yearly,Good value for money
+2025-08-03,R0115,10,9,10,8,10,56+,Prefer not to say,Quarterly,Love the quality and design
+2025-08-10,R0116,8,9,6,8,5,36-45,Other,First time,"Excellent service, will recommend"
+2025-07-17,R0117,2,3,1,1,3,18-25,Male,Quarterly,Bad customer service experience
+2025-07-22,R0118,10,9,7,10,8,56+,Female,Monthly,"Excellent service, will recommend"
+2025-07-22,R0119,10,8,9,9,8,56+,Other,Monthly,"Great product, very satisfied!"
+2025-08-12,R0120,1,1,4,1,2,36-45,Male,Monthly,Bad customer service experience
+2025-07-24,R0121,7,9,4,5,7,46-55,Other,Rarely,It works but has issues
+2025-07-31,R0122,4,6,1,6,3,46-55,Male,First time,
+2025-07-20,R0123,7,8,9,5,7,46-55,Male,First time,Okay but could be better
+2025-08-14,R0124,3,3,4,5,4,36-45,Prefer not to say,Rarely,"Terrible product, avoid"
+2025-07-31,R0125,10,10,7,8,10,26-35,Prefer not to say,Yearly,
+2025-08-03,R0126,6,7,6,7,3,36-45,Prefer not to say,Quarterly,Neutral experience
+2025-07-17,R0127,3,4,1,1,0,18-25,Prefer not to say,First time,
+2025-08-05,R0128,3,5,1,5,4,56+,Other,First time,"Terrible product, avoid"
+2025-07-20,R0129,1,1,2,1,0,18-25,Female,Monthly,Bad customer service experience
+2025-07-20,R0130,2,2,5,4,1,18-25,Other,Rarely,"Terrible product, avoid"
+2025-07-20,R0131,9,10,10,10,6,56+,Other,First time,Love the quality and design
+2025-07-18,R0132,6,6,3,5,4,56+,Prefer not to say,First time,"Average product, nothing special"
+2025-08-14,R0133,9,8,9,10,9,36-45,Female,Quarterly,Love the quality and design
+2025-07-23,R0134,10,10,7,8,8,26-35,Male,First time,Amazing experience overall
+2025-08-01,R0135,10,10,10,10,8,56+,Male,Quarterly,Love the quality and design
+2025-07-26,R0136,10,10,10,10,7,26-35,Prefer not to say,Rarely,"Excellent service, will recommend"
+2025-08-07,R0137,4,3,7,4,3,36-45,Male,First time,"Terrible product, avoid"
+2025-08-11,R0138,3,4,4,2,4,56+,Other,First time,"Poor quality, disappointed"
+2025-08-03,R0139,1,2,1,1,2,46-55,Prefer not to say,Yearly,"Terrible product, avoid"
+2025-08-16,R0140,6,5,9,8,6,36-45,Male,Yearly,
+2025-08-09,R0141,7,9,7,9,4,46-55,Other,Quarterly,Okay but could be better
+2025-08-14,R0142,9,7,10,10,7,36-45,Other,Monthly,"Excellent service, will recommend"
+2025-08-08,R0143,4,3,5,3,1,26-35,Prefer not to say,Yearly,
+2025-07-23,R0144,10,10,10,10,10,36-45,Other,Monthly,Amazing experience overall
+2025-08-02,R0145,5,5,6,3,4,56+,Male,Quarterly,"Average product, nothing special"
+2025-08-15,R0146,6,6,3,4,7,56+,Prefer not to say,Yearly,"Average product, nothing special"
+2025-08-02,R0147,10,9,9,10,10,56+,Female,First time,Love the quality and design
+2025-07-25,R0148,2,4,4,1,0,26-35,Prefer not to say,Yearly,Horrible experience
+2025-08-11,R0149,6,6,5,7,6,36-45,Male,Quarterly,"Average product, nothing special"
+2025-07-30,R0150,7,7,6,9,5,36-45,Male,Rarely,Neutral experience
+2025-08-07,R0151,7,6,8,5,6,56+,Prefer not to say,Quarterly,
+2025-07-26,R0152,9,7,10,10,10,36-45,Male,Quarterly,"Excellent service, will recommend"
+2025-08-06,R0153,8,7,6,7,6,18-25,Other,First time,Good value for money
+2025-07-21,R0154,9,7,10,9,10,26-35,Prefer not to say,Monthly,Good value for money
+2025-07-22,R0155,3,4,1,4,2,26-35,Prefer not to say,Rarely,"Terrible product, avoid"
+2025-08-09,R0156,9,8,8,10,7,36-45,Prefer not to say,Yearly,
+2025-07-23,R0157,7,9,8,8,5,26-35,Female,Quarterly,It works but has issues
+2025-07-20,R0158,6,8,3,8,3,36-45,Male,Monthly,Could improve in some areas
+2025-08-12,R0159,7,5,5,8,6,18-25,Prefer not to say,First time,Neutral experience
+2025-08-09,R0160,7,5,6,6,4,36-45,Male,Quarterly,
+2025-08-12,R0161,1,1,4,2,0,46-55,Prefer not to say,Rarely,"Poor quality, disappointed"
+2025-08-16,R0162,5,4,8,4,6,56+,Prefer not to say,First time,
+2025-08-09,R0163,5,3,2,4,5,56+,Prefer not to say,First time,It works but has issues
+2025-07-28,R0164,9,7,10,10,10,26-35,Female,Quarterly,Good value for money
+2025-08-05,R0165,4,6,4,3,1,56+,Other,First time,
+2025-07-30,R0166,9,10,10,7,9,46-55,Male,Yearly,
+2025-08-08,R0167,1,1,4,1,0,26-35,Male,Rarely,
+2025-08-06,R0168,3,1,2,5,2,26-35,Prefer not to say,Yearly,Bad customer service experience
+2025-08-14,R0169,8,6,7,7,5,26-35,Male,Quarterly,
+2025-07-31,R0170,7,9,7,7,4,26-35,Other,Quarterly,
+2025-08-15,R0171,6,6,3,6,6,46-55,Prefer not to say,Yearly,Okay but could be better
+2025-08-01,R0172,8,8,10,10,7,18-25,Prefer not to say,First time,"Excellent service, will recommend"
+2025-07-30,R0173,5,5,2,3,4,36-45,Other,Yearly,It works but has issues
+2025-08-11,R0174,8,8,8,6,7,56+,Prefer not to say,Quarterly,"Great product, very satisfied!"
+2025-08-14,R0175,7,7,8,6,4,26-35,Prefer not to say,First time,Okay but could be better
+2025-07-23,R0176,6,6,6,8,3,56+,Female,Yearly,
+2025-08-05,R0177,8,6,9,7,9,36-45,Prefer not to say,Quarterly,"Excellent service, will recommend"
+2025-07-17,R0178,2,1,4,1,2,56+,Prefer not to say,Rarely,Not worth the money
+2025-07-25,R0179,8,7,9,8,8,26-35,Male,Monthly,
+2025-08-02,R0180,3,4,1,3,2,18-25,Other,Quarterly,
+2025-07-25,R0181,3,3,4,2,0,26-35,Female,Monthly,
+2025-08-16,R0182,6,8,7,6,6,56+,Female,Rarely,
+2025-08-14,R0183,5,6,7,6,6,46-55,Prefer not to say,Rarely,Neutral experience
+2025-07-27,R0184,2,3,2,4,1,26-35,Female,Monthly,"Poor quality, disappointed"
+2025-07-21,R0185,2,4,1,2,0,26-35,Other,Monthly,Horrible experience
+2025-07-19,R0186,5,3,4,4,6,36-45,Female,Quarterly,"Average product, nothing special"
+2025-07-31,R0187,3,5,4,2,1,56+,Other,Rarely,"Poor quality, disappointed"
+2025-08-14,R0188,1,3,1,1,2,46-55,Male,Yearly,
+2025-07-30,R0189,5,5,5,4,5,36-45,Prefer not to say,First time,Okay but could be better
+2025-08-02,R0190,7,8,7,6,6,56+,Female,Quarterly,
+2025-08-06,R0191,6,7,4,6,7,56+,Male,Quarterly,"Average product, nothing special"
+2025-08-08,R0192,8,7,6,6,5,36-45,Prefer not to say,Rarely,"Excellent service, will recommend"
+2025-07-21,R0193,6,8,8,6,4,26-35,Prefer not to say,Rarely,Neutral experience
+2025-08-01,R0194,1,1,1,3,1,26-35,Female,Rarely,"Poor quality, disappointed"
+2025-08-07,R0195,8,10,10,9,7,56+,Male,First time,Love the quality and design
+2025-07-24,R0196,6,7,5,4,6,18-25,Female,Quarterly,"Average product, nothing special"
+2025-08-04,R0197,9,10,10,10,8,56+,Male,Monthly,
+2025-08-04,R0198,6,6,7,6,4,26-35,Prefer not to say,Rarely,"Average product, nothing special"
+2025-08-12,R0199,6,7,7,7,4,56+,Female,Quarterly,
+2025-08-06,R0200,3,4,4,3,4,36-45,Prefer not to say,Rarely,"Poor quality, disappointed"
+2025-08-05,R0201,6,4,6,8,5,18-25,Prefer not to say,Quarterly,
+2025-07-22,R0202,10,10,8,8,10,46-55,Female,Rarely,Good value for money
+2025-07-23,R0203,7,6,10,6,4,56+,Male,Monthly,Neutral experience
+2025-08-03,R0204,3,4,5,2,3,56+,Prefer not to say,First time,
+2025-07-31,R0205,4,6,3,5,5,46-55,Other,Monthly,Horrible experience
+2025-08-06,R0206,9,9,10,9,10,46-55,Female,Monthly,Love the quality and design
+2025-08-09,R0207,5,5,7,4,5,36-45,Prefer not to say,Quarterly,Neutral experience
+2025-08-07,R0208,2,4,4,4,2,46-55,Other,Monthly,Not worth the money
+2025-07-17,R0209,2,2,2,2,2,26-35,Female,Rarely,Horrible experience
+2025-07-25,R0210,5,4,2,7,6,26-35,Female,First time,Could improve in some areas
+2025-08-09,R0211,4,2,1,5,3,46-55,Male,Monthly,Horrible experience
+2025-07-18,R0212,3,4,5,4,3,26-35,Other,Quarterly,"Poor quality, disappointed"
+2025-07-18,R0213,2,4,1,4,0,26-35,Prefer not to say,Monthly,
+2025-08-15,R0214,7,8,5,7,4,18-25,Other,Rarely,Neutral experience
+2025-08-07,R0215,8,10,9,9,6,56+,Prefer not to say,Quarterly,"Great product, very satisfied!"
+2025-08-06,R0216,3,4,5,3,1,18-25,Other,Quarterly,Bad customer service experience
+2025-08-11,R0217,10,10,10,10,10,36-45,Male,Yearly,"Excellent service, will recommend"
+2025-08-12,R0218,8,8,6,6,7,46-55,Female,Yearly,
+2025-07-17,R0219,6,6,7,8,3,36-45,Other,Monthly,"Average product, nothing special"
+2025-08-02,R0220,5,4,5,7,4,18-25,Other,Quarterly,Okay but could be better
+2025-07-17,R0221,3,4,1,4,4,36-45,Prefer not to say,Rarely,
+2025-07-23,R0222,9,8,10,8,10,18-25,Prefer not to say,Rarely,
+2025-08-14,R0223,10,8,7,10,10,26-35,Female,Monthly,Good value for money
+2025-08-02,R0224,2,1,4,4,2,18-25,Prefer not to say,First time,Horrible experience
+2025-08-03,R0225,8,10,5,10,8,36-45,Male,Yearly,"Great product, very satisfied!"
+2025-07-24,R0226,4,6,1,2,4,36-45,Male,Rarely,
+2025-07-18,R0227,2,3,1,2,2,26-35,Female,Yearly,"Terrible product, avoid"
+2025-08-02,R0228,7,8,4,9,5,36-45,Male,Monthly,
+2025-08-04,R0229,9,8,10,8,6,18-25,Other,Yearly,Good value for money
+2025-08-03,R0230,9,10,10,8,7,46-55,Other,Monthly,"Great product, very satisfied!"
+2025-08-15,R0231,7,9,10,5,5,26-35,Male,First time,It works but has issues
+2025-07-28,R0232,1,1,3,1,1,46-55,Female,Rarely,"Poor quality, disappointed"
+2025-08-12,R0233,9,9,7,10,8,56+,Other,Monthly,"Excellent service, will recommend"
+2025-07-26,R0234,9,8,9,9,8,18-25,Female,Yearly,"Great product, very satisfied!"
+2025-08-05,R0235,7,9,6,8,7,26-35,Other,Yearly,Could improve in some areas
+2025-08-01,R0236,4,3,3,3,4,18-25,Prefer not to say,Yearly,Bad customer service experience
+2025-08-04,R0237,4,4,2,4,1,46-55,Other,First time,Bad customer service experience
+2025-08-15,R0238,5,6,7,7,6,18-25,Male,Monthly,
+2025-07-29,R0239,9,8,9,8,8,36-45,Male,Monthly,
+2025-07-17,R0240,2,3,1,4,0,46-55,Female,Rarely,Not worth the money
+2025-08-04,R0241,8,10,10,8,7,36-45,Other,Rarely,
+2025-08-02,R0242,2,3,5,2,0,36-45,Other,Yearly,Bad customer service experience
+2025-07-24,R0243,3,1,2,5,4,56+,Prefer not to say,Quarterly,Not worth the money
+2025-08-09,R0244,7,9,10,6,7,56+,Other,Quarterly,
+2025-08-01,R0245,8,9,6,8,6,26-35,Prefer not to say,Monthly,
+2025-07-30,R0246,1,3,1,1,0,18-25,Prefer not to say,Monthly,
+2025-08-09,R0247,2,1,1,1,3,46-55,Other,First time,Horrible experience
+2025-07-18,R0248,8,9,5,6,9,56+,Prefer not to say,First time,Love the quality and design
+2025-07-30,R0249,5,3,6,6,3,18-25,Male,Rarely,Okay but could be better
+2025-07-28,R0250,9,9,10,9,8,46-55,Male,Quarterly,
+2025-08-02,R0251,10,9,10,9,9,18-25,Male,First time,Amazing experience overall
+2025-07-30,R0252,8,6,10,6,6,18-25,Prefer not to say,Yearly,Love the quality and design
+2025-07-29,R0253,2,4,1,1,0,56+,Prefer not to say,Quarterly,"Poor quality, disappointed"
+2025-07-26,R0254,5,7,6,3,3,36-45,Male,Monthly,It works but has issues
+2025-07-18,R0255,2,2,1,4,0,56+,Prefer not to say,Rarely,Bad customer service experience
+2025-07-22,R0256,2,4,4,2,0,18-25,Prefer not to say,Monthly,
+2025-08-06,R0257,10,10,10,10,9,18-25,Other,Yearly,Love the quality and design
+2025-07-30,R0258,7,8,5,9,7,18-25,Other,Monthly,
+2025-08-14,R0259,5,4,5,4,5,36-45,Other,First time,Neutral experience
+2025-08-02,R0260,6,6,3,5,3,26-35,Prefer not to say,Yearly,Could improve in some areas
+2025-08-03,R0261,2,1,1,2,3,18-25,Other,Yearly,"Terrible product, avoid"
+2025-08-04,R0262,2,4,1,4,3,26-35,Prefer not to say,Monthly,Not worth the money
+2025-08-08,R0263,8,7,5,7,8,36-45,Prefer not to say,Quarterly,"Great product, very satisfied!"
+2025-08-05,R0264,5,4,7,6,6,56+,Female,Yearly,Neutral experience
+2025-08-16,R0265,7,7,10,9,7,36-45,Prefer not to say,Quarterly,Could improve in some areas
+2025-08-12,R0266,5,5,6,4,5,36-45,Female,Yearly,
+2025-08-07,R0267,8,10,10,7,7,46-55,Other,Yearly,Good value for money
+2025-08-10,R0268,10,10,8,10,7,46-55,Female,Yearly,
+2025-07-21,R0269,2,3,4,3,0,36-45,Female,Quarterly,"Terrible product, avoid"
+2025-07-22,R0270,7,5,7,9,7,56+,Prefer not to say,Rarely,It works but has issues
+2025-07-30,R0271,1,1,3,3,2,18-25,Male,Monthly,Not worth the money
+2025-08-11,R0272,10,8,10,10,9,46-55,Male,First time,"Excellent service, will recommend"
+2025-07-31,R0273,9,10,10,10,7,46-55,Other,Yearly,Good value for money
+2025-07-25,R0274,9,8,8,7,9,18-25,Other,Yearly,
+2025-08-14,R0275,2,1,1,2,1,46-55,Female,Rarely,"Terrible product, avoid"
+2025-08-13,R0276,8,9,7,6,7,18-25,Male,First time,
+2025-07-27,R0277,2,1,4,1,3,26-35,Female,Quarterly,"Terrible product, avoid"
+2025-08-09,R0278,7,6,5,8,7,18-25,Female,Yearly,It works but has issues
+2025-08-16,R0279,4,3,3,2,5,18-25,Female,Quarterly,"Terrible product, avoid"
+2025-08-13,R0280,5,6,6,5,6,46-55,Prefer not to say,Rarely,Neutral experience
+2025-07-20,R0281,8,10,6,8,9,56+,Male,Monthly,"Excellent service, will recommend"
+2025-08-07,R0282,2,1,1,1,3,46-55,Prefer not to say,Rarely,"Terrible product, avoid"
+2025-08-03,R0283,3,4,5,5,1,56+,Female,Yearly,Bad customer service experience
+2025-08-06,R0284,8,10,5,8,5,46-55,Female,Monthly,
+2025-07-17,R0285,9,10,10,10,9,46-55,Prefer not to say,Yearly,"Great product, very satisfied!"
+2025-07-29,R0286,1,1,1,1,0,26-35,Other,Monthly,
+2025-07-29,R0287,8,10,9,6,9,18-25,Other,Rarely,
+2025-08-05,R0288,9,7,10,10,10,26-35,Prefer not to say,First time,
+2025-07-27,R0289,4,4,7,2,4,36-45,Other,First time,"Poor quality, disappointed"
+2025-07-23,R0290,4,3,7,6,3,56+,Prefer not to say,Monthly,Bad customer service experience
+2025-07-21,R0291,4,2,5,4,5,36-45,Female,Quarterly,
+2025-08-07,R0292,5,7,4,7,2,26-35,Prefer not to say,First time,
+2025-07-20,R0293,3,2,1,2,2,26-35,Prefer not to say,Yearly,Not worth the money
+2025-07-27,R0294,7,8,7,5,4,46-55,Other,Quarterly,It works but has issues
+2025-08-06,R0295,10,8,10,8,10,36-45,Male,Rarely,Amazing experience overall
+2025-07-21,R0296,4,5,3,4,3,36-45,Female,Rarely,
+2025-07-22,R0297,6,4,3,4,6,18-25,Male,Monthly,"Average product, nothing special"
+2025-07-17,R0298,7,6,9,6,6,26-35,Other,First time,Neutral experience
+2025-08-14,R0299,6,5,3,7,5,26-35,Prefer not to say,First time,
+2025-08-16,R0300,4,5,1,3,5,26-35,Prefer not to say,First time,Not worth the money
+2025-07-21,R0301,2,3,4,1,2,18-25,Female,Yearly,"Poor quality, disappointed"
+2025-08-13,R0302,6,6,5,5,6,26-35,Female,First time,"Average product, nothing special"
+2025-07-28,R0303,3,4,2,2,1,46-55,Prefer not to say,Monthly,"Poor quality, disappointed"
+2025-08-12,R0304,2,4,4,3,1,46-55,Other,Monthly,"Poor quality, disappointed"
+2025-08-09,R0305,9,10,10,10,8,18-25,Other,Monthly,Good value for money
+2025-08-10,R0306,7,7,9,5,5,46-55,Prefer not to say,First time,Could improve in some areas
+2025-08-14,R0307,9,7,8,9,7,46-55,Prefer not to say,Quarterly,"Excellent service, will recommend"
+2025-07-23,R0308,8,6,5,10,5,18-25,Other,Monthly,"Great product, very satisfied!"
+2025-07-17,R0309,7,9,6,9,7,46-55,Prefer not to say,First time,Could improve in some areas
+2025-07-28,R0310,3,3,1,3,0,56+,Female,Monthly,"Terrible product, avoid"
+2025-07-29,R0311,2,2,4,3,0,18-25,Female,First time,
+2025-08-13,R0312,8,10,9,6,7,26-35,Male,First time,
+2025-07-25,R0313,1,1,1,1,2,56+,Other,Monthly,Not worth the money
+2025-07-24,R0314,2,1,1,3,1,56+,Male,Quarterly,
+2025-07-29,R0315,2,3,2,4,1,18-25,Prefer not to say,Rarely,Bad customer service experience
+2025-08-08,R0316,2,4,4,1,0,56+,Male,First time,
+2025-08-16,R0317,4,2,4,4,4,26-35,Female,First time,"Terrible product, avoid"
+2025-08-09,R0318,6,5,6,6,5,18-25,Other,First time,"Average product, nothing special"
+2025-08-11,R0319,4,6,1,5,1,46-55,Other,Quarterly,Horrible experience
+2025-08-02,R0320,1,1,1,1,2,36-45,Female,Yearly,"Terrible product, avoid"
+2025-07-23,R0321,4,6,7,3,2,18-25,Prefer not to say,First time,Not worth the money
+2025-07-27,R0322,1,1,1,2,0,18-25,Female,Rarely,
+2025-08-03,R0323,8,6,6,8,5,18-25,Female,Rarely,Love the quality and design
+2025-08-02,R0324,2,4,1,4,0,46-55,Male,Rarely,"Terrible product, avoid"
+2025-07-26,R0325,3,2,2,3,2,46-55,Other,Quarterly,Bad customer service experience
+2025-08-14,R0326,4,3,7,6,1,26-35,Male,Monthly,Not worth the money
+2025-08-03,R0327,2,4,1,1,2,36-45,Prefer not to say,Quarterly,
+2025-08-14,R0328,3,3,6,5,0,26-35,Other,Monthly,Bad customer service experience
+2025-07-17,R0329,6,7,7,4,5,36-45,Female,First time,
+2025-07-20,R0330,8,10,10,10,6,18-25,Prefer not to say,First time,
+2025-08-12,R0331,2,1,1,1,0,26-35,Prefer not to say,Quarterly,"Poor quality, disappointed"
+2025-07-29,R0332,10,10,10,8,7,18-25,Female,Yearly,
+2025-08-14,R0333,6,4,3,7,3,26-35,Prefer not to say,Yearly,It works but has issues
+2025-07-26,R0334,7,6,6,6,5,36-45,Other,Yearly,
+2025-08-15,R0335,10,10,10,9,9,46-55,Prefer not to say,Rarely,"Great product, very satisfied!"
+2025-08-08,R0336,7,6,7,6,8,26-35,Male,Yearly,
+2025-08-05,R0337,8,10,10,9,7,56+,Other,Yearly,"Great product, very satisfied!"
+2025-08-06,R0338,10,9,7,10,7,46-55,Other,Rarely,
+2025-08-11,R0339,2,1,4,1,1,56+,Male,Monthly,"Terrible product, avoid"
+2025-08-05,R0340,3,2,1,5,2,36-45,Male,Quarterly,
+2025-07-29,R0341,3,5,1,4,4,36-45,Female,Yearly,"Poor quality, disappointed"
+2025-08-09,R0342,10,9,7,10,10,18-25,Other,Rarely,"Excellent service, will recommend"
+2025-08-06,R0343,3,3,1,1,1,56+,Female,First time,
+2025-07-20,R0344,6,4,5,7,7,18-25,Other,Quarterly,Okay but could be better
+2025-07-24,R0345,7,8,9,7,5,56+,Other,Monthly,Okay but could be better
+2025-08-04,R0346,5,5,3,4,2,56+,Prefer not to say,Rarely,Could improve in some areas
+2025-08-06,R0347,10,9,10,10,7,46-55,Female,Quarterly,
+2025-08-09,R0348,6,6,4,4,5,46-55,Male,Quarterly,"Average product, nothing special"
+2025-08-05,R0349,5,3,7,3,2,46-55,Prefer not to say,Yearly,
+2025-07-19,R0350,7,8,7,7,8,46-55,Male,Yearly,
+2025-07-29,R0351,4,3,4,2,1,36-45,Male,Quarterly,"Poor quality, disappointed"
+2025-08-14,R0352,6,5,6,5,3,56+,Male,Quarterly,Could improve in some areas
+2025-07-19,R0353,8,6,8,7,9,46-55,Female,First time,"Excellent service, will recommend"
+2025-08-10,R0354,7,9,9,9,6,36-45,Other,Monthly,It works but has issues
+2025-07-29,R0355,9,10,7,7,8,18-25,Prefer not to say,First time,Good value for money
+2025-08-01,R0356,4,2,1,3,2,36-45,Male,Yearly,
+2025-08-07,R0357,7,8,7,7,4,56+,Prefer not to say,Monthly,It works but has issues
+2025-08-05,R0358,3,4,1,3,3,46-55,Other,Monthly,
+2025-07-29,R0359,1,1,4,1,0,36-45,Prefer not to say,Rarely,"Poor quality, disappointed"
+2025-07-21,R0360,7,9,7,9,7,56+,Female,Yearly,It works but has issues
+2025-07-19,R0361,1,3,2,3,2,56+,Female,First time,
+2025-08-02,R0362,3,2,1,2,1,18-25,Prefer not to say,First time,
+2025-08-03,R0363,4,3,7,6,3,36-45,Male,First time,"Terrible product, avoid"
+2025-07-30,R0364,6,6,7,7,3,56+,Prefer not to say,First time,Okay but could be better
+2025-07-29,R0365,10,10,10,8,7,56+,Male,Quarterly,
+2025-07-19,R0366,6,7,5,7,6,56+,Prefer not to say,First time,It works but has issues
+2025-08-12,R0367,10,10,10,10,7,46-55,Other,Monthly,Amazing experience overall
+2025-07-18,R0368,5,5,2,5,4,36-45,Other,Yearly,
+2025-07-26,R0369,2,1,1,2,2,36-45,Other,Yearly,"Poor quality, disappointed"
+2025-08-10,R0370,8,7,10,9,8,56+,Other,First time,"Excellent service, will recommend"
+2025-08-14,R0371,5,7,5,4,6,56+,Male,Monthly,Okay but could be better
+2025-07-21,R0372,1,1,1,2,0,36-45,Female,Quarterly,"Terrible product, avoid"
+2025-07-31,R0373,7,5,9,5,5,36-45,Prefer not to say,Rarely,It works but has issues
+2025-07-29,R0374,9,9,8,8,8,18-25,Other,First time,"Excellent service, will recommend"
+2025-07-20,R0375,10,9,10,9,8,26-35,Other,Yearly,"Great product, very satisfied!"
+2025-08-01,R0376,3,2,4,1,1,36-45,Other,Quarterly,"Terrible product, avoid"
+2025-07-20,R0377,6,7,5,5,6,36-45,Prefer not to say,Rarely,Could improve in some areas
+2025-07-26,R0378,6,8,8,8,7,36-45,Other,First time,Neutral experience
+2025-08-08,R0379,6,6,5,6,4,26-35,Female,First time,
+2025-07-22,R0380,10,10,10,10,8,18-25,Prefer not to say,Quarterly,Amazing experience overall
+2025-08-04,R0381,7,5,8,9,5,36-45,Female,Rarely,It works but has issues
+2025-07-18,R0382,6,8,5,5,7,26-35,Other,First time,Neutral experience
+2025-07-24,R0383,9,8,10,9,6,26-35,Other,Monthly,
+2025-08-07,R0384,7,7,6,7,8,36-45,Prefer not to say,First time,Could improve in some areas
+2025-07-29,R0385,10,8,10,9,10,18-25,Prefer not to say,Rarely,"Great product, very satisfied!"
+2025-07-20,R0386,3,2,1,3,3,56+,Prefer not to say,Monthly,Bad customer service experience
+2025-07-23,R0387,2,3,1,1,1,18-25,Male,Yearly,Bad customer service experience
+2025-07-29,R0388,3,4,6,1,1,56+,Prefer not to say,Yearly,"Terrible product, avoid"
+2025-08-04,R0389,1,1,2,1,0,18-25,Other,Rarely,"Poor quality, disappointed"
+2025-07-27,R0390,4,3,6,4,3,26-35,Male,Yearly,Not worth the money
+2025-08-11,R0391,2,1,1,2,2,56+,Other,Yearly,
+2025-08-12,R0392,6,7,5,5,4,46-55,Male,Monthly,Okay but could be better
+2025-08-10,R0393,1,3,2,1,0,36-45,Male,Yearly,
+2025-08-08,R0394,9,10,6,10,6,18-25,Male,First time,Amazing experience overall
+2025-08-02,R0395,7,5,8,7,7,26-35,Female,First time,"Average product, nothing special"
+2025-07-26,R0396,9,9,10,10,7,46-55,Male,Rarely,
+2025-08-13,R0397,5,3,8,3,5,26-35,Female,Quarterly,
+2025-08-10,R0398,6,7,5,5,3,56+,Prefer not to say,Monthly,It works but has issues
+2025-08-06,R0399,4,2,1,2,1,56+,Prefer not to say,Monthly,
+2025-07-23,R0400,9,7,10,7,8,26-35,Prefer not to say,Quarterly,"Great product, very satisfied!"
+2025-08-13,R0401,3,1,6,3,2,36-45,Prefer not to say,First time,"Poor quality, disappointed"
+2025-08-16,R0402,3,2,2,3,3,56+,Other,First time,Not worth the money
+2025-08-11,R0403,2,3,2,3,1,46-55,Prefer not to say,Yearly,Bad customer service experience
+2025-08-13,R0404,3,1,6,2,0,46-55,Prefer not to say,Rarely,Bad customer service experience
+2025-07-28,R0405,7,7,8,5,5,46-55,Prefer not to say,First time,
+2025-08-02,R0406,1,1,1,1,0,56+,Female,Quarterly,Horrible experience
+2025-08-13,R0407,7,6,7,7,7,26-35,Male,First time,Okay but could be better
+2025-07-31,R0408,8,9,10,7,5,46-55,Other,Monthly,Love the quality and design
+2025-08-15,R0409,9,8,10,10,9,26-35,Male,Yearly,Good value for money
+2025-08-02,R0410,2,3,2,2,0,46-55,Male,First time,"Poor quality, disappointed"
+2025-07-30,R0411,9,7,10,7,10,56+,Other,Rarely,Amazing experience overall
+2025-07-17,R0412,6,6,9,4,4,46-55,Other,Rarely,
+2025-07-28,R0413,8,8,10,9,5,18-25,Female,First time,Love the quality and design
+2025-07-30,R0414,9,9,10,7,6,26-35,Prefer not to say,Monthly,
+2025-07-24,R0415,7,5,6,9,5,26-35,Male,Yearly,Okay but could be better
+2025-07-25,R0416,6,4,9,7,3,56+,Male,Yearly,Could improve in some areas
+2025-07-17,R0417,9,8,9,7,10,18-25,Prefer not to say,Rarely,Good value for money
+2025-07-23,R0418,3,5,1,2,0,46-55,Other,Rarely,
+2025-08-03,R0419,10,9,9,10,9,36-45,Prefer not to say,Monthly,Good value for money
+2025-07-25,R0420,9,9,10,10,8,56+,Female,Monthly,Love the quality and design
+2025-07-26,R0421,6,5,8,5,7,56+,Other,First time,
+2025-07-30,R0422,8,10,9,9,9,36-45,Prefer not to say,First time,"Great product, very satisfied!"
+2025-08-04,R0423,3,1,5,1,1,36-45,Female,Quarterly,Bad customer service experience
+2025-07-21,R0424,1,1,1,3,0,36-45,Prefer not to say,First time,Horrible experience
+2025-07-20,R0425,4,6,4,3,5,36-45,Male,Yearly,Not worth the money
+2025-07-17,R0426,9,7,6,9,7,56+,Prefer not to say,Monthly,
+2025-07-25,R0427,6,8,7,8,4,26-35,Other,Yearly,"Average product, nothing special"
+2025-08-11,R0428,3,5,1,4,0,46-55,Other,Rarely,Bad customer service experience
+2025-07-29,R0429,5,3,4,6,3,18-25,Female,Quarterly,Could improve in some areas
+2025-07-21,R0430,5,6,8,7,6,36-45,Male,Quarterly,Okay but could be better
+2025-07-31,R0431,2,4,1,3,3,56+,Prefer not to say,First time,Bad customer service experience
+2025-07-26,R0432,6,6,5,6,4,56+,Prefer not to say,Rarely,
+2025-07-27,R0433,1,1,3,1,1,26-35,Female,First time,Not worth the money
+2025-08-04,R0434,2,3,1,4,1,18-25,Other,Rarely,
+2025-08-02,R0435,8,6,7,7,7,56+,Male,First time,Good value for money
+2025-07-30,R0436,1,1,1,1,1,18-25,Female,Rarely,
+2025-07-19,R0437,7,5,9,6,4,46-55,Other,First time,"Average product, nothing special"
+2025-08-11,R0438,5,7,2,7,3,36-45,Prefer not to say,Yearly,It works but has issues
+2025-08-03,R0439,6,4,6,4,7,18-25,Male,Rarely,"Average product, nothing special"
+2025-08-05,R0440,9,7,8,9,10,18-25,Other,Yearly,"Great product, very satisfied!"
+2025-08-01,R0441,3,5,1,2,3,56+,Other,Monthly,Not worth the money
+2025-07-17,R0442,1,3,4,3,0,18-25,Male,First time,"Terrible product, avoid"
+2025-07-30,R0443,9,7,8,8,8,26-35,Prefer not to say,Rarely,"Excellent service, will recommend"
+2025-08-09,R0444,10,10,8,8,8,56+,Male,Rarely,Good value for money
+2025-08-14,R0445,5,3,4,3,3,56+,Prefer not to say,Quarterly,Okay but could be better
+2025-08-13,R0446,5,7,2,4,4,46-55,Prefer not to say,Quarterly,Neutral experience
+2025-07-25,R0447,10,9,10,10,9,36-45,Prefer not to say,Monthly,"Excellent service, will recommend"
+2025-07-22,R0448,4,5,3,4,2,36-45,Prefer not to say,Yearly,Not worth the money
+2025-08-01,R0449,9,7,7,10,6,36-45,Female,Rarely,"Great product, very satisfied!"
+2025-07-24,R0450,2,1,5,4,0,56+,Prefer not to say,Rarely,"Poor quality, disappointed"
+2025-07-30,R0451,5,7,6,6,3,36-45,Prefer not to say,Monthly,
+2025-07-29,R0452,5,4,5,7,6,18-25,Prefer not to say,Quarterly,Okay but could be better
+2025-07-20,R0453,10,9,10,10,8,46-55,Female,Monthly,Good value for money
+2025-07-26,R0454,3,4,2,1,1,46-55,Female,First time,Bad customer service experience
+2025-08-15,R0455,4,6,7,4,4,46-55,Prefer not to say,First time,Not worth the money
+2025-08-13,R0456,9,9,10,9,10,56+,Female,Yearly,Love the quality and design
+2025-07-29,R0457,2,4,1,3,0,56+,Prefer not to say,Quarterly,
+2025-08-05,R0458,8,9,9,6,9,26-35,Prefer not to say,Monthly,Good value for money
+2025-07-27,R0459,5,4,3,4,3,36-45,Male,Monthly,Neutral experience
+2025-07-24,R0460,2,3,4,3,2,26-35,Female,Yearly,"Poor quality, disappointed"
+2025-08-12,R0461,10,10,8,9,10,18-25,Female,First time,"Excellent service, will recommend"
+2025-07-31,R0462,7,9,8,5,6,18-25,Female,Yearly,It works but has issues
+2025-07-20,R0463,8,7,6,9,9,26-35,Female,Rarely,Love the quality and design
+2025-08-11,R0464,6,7,7,8,3,26-35,Prefer not to say,Yearly,"Average product, nothing special"
+2025-08-10,R0465,9,10,10,10,7,56+,Male,Monthly,Good value for money
+2025-07-28,R0466,1,3,2,1,0,46-55,Female,Rarely,"Poor quality, disappointed"
+2025-07-19,R0467,7,9,7,7,4,56+,Prefer not to say,Monthly,
+2025-08-01,R0468,7,7,8,9,4,46-55,Female,Quarterly,Okay but could be better
+2025-07-18,R0469,2,2,3,4,2,36-45,Female,First time,
+2025-07-22,R0470,1,3,2,1,2,18-25,Prefer not to say,Monthly,Not worth the money
+2025-08-03,R0471,6,4,4,7,7,36-45,Other,Rarely,Neutral experience
+2025-07-28,R0472,5,6,8,4,5,56+,Prefer not to say,Monthly,Could improve in some areas
+2025-08-01,R0473,5,5,6,5,5,26-35,Male,Monthly,Okay but could be better
+2025-08-13,R0474,4,6,4,4,5,56+,Male,Monthly,"Poor quality, disappointed"
+2025-07-22,R0475,2,1,2,4,2,18-25,Male,Quarterly,"Poor quality, disappointed"
+2025-07-28,R0476,1,2,1,3,2,36-45,Male,Monthly,"Terrible product, avoid"
+2025-08-16,R0477,4,6,3,3,1,56+,Female,Rarely,"Poor quality, disappointed"
+2025-08-05,R0478,4,2,2,2,3,46-55,Other,Yearly,Bad customer service experience
+2025-07-31,R0479,1,1,1,3,0,56+,Other,Quarterly,
+2025-08-08,R0480,4,6,2,5,4,56+,Male,Quarterly,Horrible experience
+2025-08-13,R0481,9,7,10,9,8,18-25,Other,Rarely,
+2025-07-29,R0482,5,6,5,7,5,26-35,Other,Yearly,Could improve in some areas
+2025-07-20,R0483,1,2,1,1,0,46-55,Female,Monthly,
+2025-08-03,R0484,6,8,7,4,5,26-35,Other,First time,Neutral experience
+2025-08-14,R0485,9,8,9,9,8,26-35,Other,Monthly,
+2025-07-26,R0486,4,5,6,3,2,26-35,Other,Monthly,Bad customer service experience
+2025-07-21,R0487,10,10,8,8,7,18-25,Prefer not to say,Rarely,Good value for money
+2025-07-17,R0488,1,2,1,3,0,46-55,Other,Yearly,Horrible experience
+2025-08-08,R0489,7,6,10,9,5,18-25,Prefer not to say,Yearly,
+2025-08-15,R0490,9,9,9,8,9,18-25,Prefer not to say,Quarterly,"Great product, very satisfied!"
+2025-07-26,R0491,4,5,5,2,3,36-45,Other,Monthly,Bad customer service experience
+2025-08-08,R0492,8,10,7,8,6,46-55,Prefer not to say,Monthly,Love the quality and design
+2025-08-05,R0493,7,7,7,6,8,26-35,Female,First time,
+2025-07-22,R0494,4,6,4,5,2,26-35,Female,Yearly,
+2025-08-11,R0495,7,8,5,9,8,36-45,Prefer not to say,Quarterly,Could improve in some areas
+2025-08-15,R0496,7,5,9,6,4,26-35,Other,Yearly,
+2025-08-13,R0497,8,8,7,8,7,56+,Other,Quarterly,"Great product, very satisfied!"
+2025-08-05,R0498,10,9,10,10,10,26-35,Other,Quarterly,Good value for money
+2025-08-01,R0499,8,6,8,10,7,46-55,Female,Monthly,Love the quality and design
+2025-08-03,R0500,10,10,10,8,7,26-35,Other,Monthly,Love the quality and design

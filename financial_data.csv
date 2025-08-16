@@ -1,0 +1,801 @@
+transaction_date,transaction_id,account_number,transaction_type,category,amount,balance_after,description,merchant
+2025-02-24 14:41:23,TXN000001,ACC005,Deposit,Insurance,2167.42,40308.62,Deposit - Insurance,Store B
+2025-06-18 14:41:23,TXN000002,ACC005,Refund,Salary,6580.1,46888.72,Refund - Salary,
+2025-05-01 14:41:23,TXN000003,ACC002,Payment,Insurance,-447.72,5677.76,Payment - Insurance,
+2025-07-07 14:41:23,TXN000004,ACC004,Transfer,Transportation,293.78,15338.27,Transfer - Transportation,
+2025-07-21 14:41:23,TXN000005,ACC001,Payment,Utilities,-237.58,33536.62,Payment - Utilities,Store A
+2025-04-21 14:41:23,TXN000006,ACC005,Deposit,Shopping,486.12,47374.84,Deposit - Shopping,
+2025-03-11 14:41:23,TXN000007,ACC003,Refund,Entertainment,3552.4,20928.72,Refund - Entertainment,Store B
+2025-06-03 14:41:23,TXN000008,ACC001,Interest,Entertainment,4345.77,37882.39,Interest - Entertainment,Bank ATM
+2025-03-07 14:41:23,TXN000009,ACC003,Withdrawal,Healthcare,-742.78,20185.94,Withdrawal - Healthcare,
+2025-02-23 14:41:23,TXN000010,ACC001,Refund,Groceries,2717.29,40599.68,Refund - Groceries,Bank ATM
+2025-05-11 14:41:23,TXN000011,ACC003,Fee,Loan,-478.25,19707.69,Fee - Loan,Store A
+2025-06-19 14:41:23,TXN000012,ACC001,Interest,Healthcare,2065.71,42665.39,Interest - Healthcare,Direct Deposit
+2025-05-28 14:41:23,TXN000013,ACC002,Fee,Investment,-821.48,4856.28,Fee - Investment,
+2025-04-21 14:41:23,TXN000014,ACC002,Transfer,Groceries,770.49,5626.77,Transfer - Groceries,
+2025-03-20 14:41:23,TXN000015,ACC004,Refund,Shopping,1873.78,17212.05,Refund - Shopping,
+2025-07-12 14:41:23,TXN000016,ACC005,Payment,Utilities,-444.44,46930.4,Payment - Utilities,Store B
+2025-02-23 14:41:23,TXN000017,ACC004,Refund,Utilities,1985.36,19197.41,Refund - Utilities,Bank ATM
+2025-04-03 14:41:23,TXN000018,ACC003,Refund,Salary,3572.76,23280.45,Refund - Salary,
+2025-06-09 14:41:23,TXN000019,ACC003,Deposit,Transportation,2230.35,25510.8,Deposit - Transportation,
+2025-06-10 14:41:23,TXN000020,ACC005,Interest,Groceries,2587.64,49518.04,Interest - Groceries,
+2025-06-01 14:41:23,TXN000021,ACC005,Refund,Entertainment,848.91,50366.95,Refund - Entertainment,
+2025-03-31 14:41:23,TXN000022,ACC005,Deposit,Insurance,1688.36,52055.32,Deposit - Insurance,Online Shop
+2025-05-30 14:41:23,TXN000023,ACC002,Deposit,Entertainment,4402.25,10029.02,Deposit - Entertainment,
+2025-07-26 14:41:23,TXN000024,ACC004,Interest,Utilities,4892.12,24089.53,Interest - Utilities,Store B
+2025-07-15 14:41:23,TXN000025,ACC004,Refund,Groceries,1398.78,25488.31,Refund - Groceries,
+2025-04-30 14:41:23,TXN000026,ACC002,Refund,Entertainment,3593.45,13622.47,Refund - Entertainment,
+2025-03-03 14:41:23,TXN000027,ACC003,Payment,Loan,-930.4,24580.4,Payment - Loan,Store A
+2025-05-22 14:41:23,TXN000028,ACC001,Refund,Loan,1227.56,43892.95,Refund - Loan,Store A
+2025-03-08 14:41:23,TXN000029,ACC001,Withdrawal,Utilities,-443.85,43449.09,Withdrawal - Utilities,Store B
+2025-06-06 14:41:23,TXN000030,ACC004,Withdrawal,Loan,-308.01,25180.3,Withdrawal - Loan,
+2025-03-23 14:41:23,TXN000031,ACC005,Payment,Entertainment,-1580.01,50475.31,Payment - Entertainment,
+2025-06-29 14:41:23,TXN000032,ACC001,Deposit,Shopping,1836.06,45285.15,Deposit - Shopping,
+2025-08-03 14:41:23,TXN000033,ACC001,Deposit,Shopping,3668.25,48953.4,Deposit - Shopping,
+2025-07-20 14:41:23,TXN000034,ACC002,Withdrawal,Entertainment,-1095.76,12526.71,Withdrawal - Entertainment,Store B
+2025-06-06 14:41:23,TXN000035,ACC004,Withdrawal,Utilities,-444.54,24735.76,Withdrawal - Utilities,Store A
+2025-03-03 14:41:23,TXN000036,ACC005,Interest,Salary,7631.83,58107.14,Interest - Salary,
+2025-07-05 14:41:23,TXN000037,ACC004,Payment,Investment,-466.81,24268.95,Payment - Investment,Store A
+2025-07-05 14:41:23,TXN000038,ACC004,Deposit,Shopping,1399.49,25668.45,Deposit - Shopping,
+2025-04-22 14:41:23,TXN000039,ACC003,Payment,Loan,-1340.65,23239.76,Payment - Loan,Store B
+2025-06-02 14:41:23,TXN000040,ACC002,Deposit,Insurance,3705.11,16231.82,Deposit - Insurance,Online Shop
+2025-08-02 14:41:23,TXN000041,ACC001,Refund,Investment,2563.97,51517.37,Refund - Investment,
+2025-07-07 14:41:23,TXN000042,ACC001,Refund,Utilities,4271.58,55788.94,Refund - Utilities,Store A
+2025-02-25 14:41:23,TXN000043,ACC002,Payment,Utilities,-327.87,15903.95,Payment - Utilities,Store A
+2025-03-11 14:41:23,TXN000044,ACC001,Payment,Insurance,-226.55,55562.4,Payment - Insurance,
+2025-05-28 14:41:23,TXN000045,ACC002,Transfer,Shopping,704.52,16608.47,Transfer - Shopping,Online Shop
+2025-07-29 14:41:23,TXN000046,ACC001,Payment,Insurance,-498.44,55063.96,Payment - Insurance,Store B
+2025-04-09 14:41:23,TXN000047,ACC003,Withdrawal,Healthcare,-1767.69,21472.07,Withdrawal - Healthcare,
+2025-05-14 14:41:23,TXN000048,ACC003,Withdrawal,Investment,-1675.8,19796.27,Withdrawal - Investment,
+2025-03-13 14:41:23,TXN000049,ACC005,Deposit,Loan,1566.96,59674.1,Deposit - Loan,Store B
+2025-06-10 14:41:23,TXN000050,ACC001,Deposit,Loan,861.69,55925.65,Deposit - Loan,Store B
+2025-05-21 14:41:23,TXN000051,ACC002,Fee,Transportation,-1035.55,15572.93,Fee - Transportation,Store A
+2025-07-24 14:41:23,TXN000052,ACC004,Interest,Transportation,316.03,25984.47,Interest - Transportation,Store B
+2025-03-06 14:41:23,TXN000053,ACC003,Withdrawal,Investment,-1125.78,18670.49,Withdrawal - Investment,Store A
+2025-07-19 14:41:23,TXN000054,ACC001,Fee,Groceries,-258.65,55667.0,Fee - Groceries,Store B
+2025-04-28 14:41:23,TXN000055,ACC002,Deposit,Transportation,1886.79,17459.72,Deposit - Transportation,
+2025-08-06 14:41:23,TXN000056,ACC003,Withdrawal,Entertainment,-1350.52,17319.97,Withdrawal - Entertainment,Direct Deposit
+2025-05-04 14:41:23,TXN000057,ACC005,Fee,Groceries,-109.18,59564.92,Fee - Groceries,Store B
+2025-05-03 14:41:23,TXN000058,ACC001,Withdrawal,Healthcare,-1575.65,54091.35,Withdrawal - Healthcare,
+2025-06-14 14:41:23,TXN000059,ACC003,Withdrawal,Utilities,-115.49,17204.48,Withdrawal - Utilities,Store B
+2025-04-21 14:41:23,TXN000060,ACC003,Transfer,Entertainment,121.3,17325.78,Transfer - Entertainment,Online Shop
+2025-06-06 14:41:23,TXN000061,ACC001,Interest,Transportation,1820.62,55911.97,Interest - Transportation,
+2025-04-01 14:41:23,TXN000062,ACC003,Deposit,Utilities,4397.49,21723.27,Deposit - Utilities,Direct Deposit
+2025-06-10 14:41:23,TXN000063,ACC001,Deposit,Insurance,2229.36,58141.33,Deposit - Insurance,
+2025-05-28 14:41:23,TXN000064,ACC004,Refund,Loan,666.66,26651.14,Refund - Loan,
+2025-06-29 14:41:23,TXN000065,ACC003,Deposit,Shopping,108.29,21831.55,Deposit - Shopping,
+2025-04-01 14:41:23,TXN000066,ACC002,Transfer,Shopping,953.99,18413.71,Transfer - Shopping,
+2025-03-10 14:41:23,TXN000067,ACC003,Fee,Utilities,-220.13,21611.43,Fee - Utilities,Bank ATM
+2025-05-25 14:41:23,TXN000068,ACC004,Fee,Transportation,-1131.1,25520.03,Fee - Transportation,
+2025-05-11 14:41:23,TXN000069,ACC002,Refund,Insurance,1574.65,19988.36,Refund - Insurance,Store A
+2025-05-31 14:41:23,TXN000070,ACC003,Withdrawal,Shopping,-1582.23,20029.2,Withdrawal - Shopping,Online Shop
+2025-04-19 14:41:23,TXN000071,ACC004,Payment,Entertainment,-1046.79,24473.25,Payment - Entertainment,
+2025-07-04 14:41:23,TXN000072,ACC001,Transfer,Loan,-184.05,57957.28,Transfer - Loan,
+2025-06-17 14:41:23,TXN000073,ACC003,Withdrawal,Entertainment,-337.34,19691.86,Withdrawal - Entertainment,Bank ATM
+2025-03-13 14:41:23,TXN000074,ACC001,Payment,Shopping,-1777.97,56179.31,Payment - Shopping,
+2025-02-19 14:41:23,TXN000075,ACC004,Payment,Shopping,-525.77,23947.48,Payment - Shopping,Store A
+2025-07-20 14:41:23,TXN000076,ACC004,Withdrawal,Groceries,-223.98,23723.5,Withdrawal - Groceries,Direct Deposit
+2025-06-14 14:41:23,TXN000077,ACC001,Payment,Groceries,-216.89,55962.42,Payment - Groceries,
+2025-03-17 14:41:23,TXN000078,ACC003,Interest,Investment,3102.0,22793.85,Interest - Investment,
+2025-04-09 14:41:23,TXN000079,ACC004,Interest,Loan,2284.98,26008.47,Interest - Loan,Bank ATM
+2025-04-23 14:41:23,TXN000080,ACC003,Interest,Entertainment,4215.33,27009.18,Interest - Entertainment,Direct Deposit
+2025-04-14 14:41:23,TXN000081,ACC002,Transfer,Investment,742.19,20730.55,Transfer - Investment,Online Shop
+2025-05-27 14:41:23,TXN000082,ACC005,Deposit,Groceries,839.07,60403.99,Deposit - Groceries,Store B
+2025-02-17 14:41:23,TXN000083,ACC002,Deposit,Shopping,2097.24,22827.79,Deposit - Shopping,Bank ATM
+2025-08-01 14:41:23,TXN000084,ACC002,Interest,Shopping,2008.44,24836.22,Interest - Shopping,
+2025-02-19 14:41:23,TXN000085,ACC001,Interest,Insurance,1963.87,57926.29,Interest - Insurance,Online Shop
+2025-06-01 14:41:23,TXN000086,ACC004,Interest,Shopping,2737.28,28745.76,Interest - Shopping,
+2025-03-15 14:41:23,TXN000087,ACC002,Payment,Entertainment,-582.22,24254.0,Payment - Entertainment,Bank ATM
+2025-05-22 14:41:23,TXN000088,ACC004,Fee,Groceries,-279.89,28465.87,Fee - Groceries,
+2025-04-02 14:41:23,TXN000089,ACC001,Payment,Insurance,-110.84,57815.45,Payment - Insurance,Store B
+2025-04-20 14:41:23,TXN000090,ACC002,Deposit,Transportation,1957.61,26211.61,Deposit - Transportation,Online Shop
+2025-05-22 14:41:23,TXN000091,ACC004,Transfer,Shopping,-851.42,27614.45,Transfer - Shopping,
+2025-03-31 14:41:23,TXN000092,ACC001,Transfer,Entertainment,803.11,58618.55,Transfer - Entertainment,Store A
+2025-06-14 14:41:23,TXN000093,ACC002,Interest,Salary,4192.72,30404.33,Interest - Salary,Store A
+2025-03-25 14:41:23,TXN000094,ACC002,Payment,Transportation,-1545.45,28858.88,Payment - Transportation,Direct Deposit
+2025-07-18 14:41:23,TXN000095,ACC002,Transfer,Utilities,936.0,29794.88,Transfer - Utilities,Bank ATM
+2025-05-07 14:41:23,TXN000096,ACC002,Deposit,Insurance,3484.01,33278.89,Deposit - Insurance,Store A
+2025-02-19 14:41:23,TXN000097,ACC003,Interest,Insurance,4047.09,31056.27,Interest - Insurance,
+2025-03-25 14:41:23,TXN000098,ACC001,Transfer,Loan,-695.37,57923.19,Transfer - Loan,
+2025-05-21 14:41:23,TXN000099,ACC001,Interest,Shopping,4129.42,62052.61,Interest - Shopping,Online Shop
+2025-03-07 14:41:23,TXN000100,ACC004,Fee,Groceries,-233.45,27381.0,Fee - Groceries,
+2025-06-08 14:41:23,TXN000101,ACC005,Interest,Loan,3895.74,64299.73,Interest - Loan,
+2025-03-18 14:41:23,TXN000102,ACC003,Transfer,Entertainment,351.04,31407.3,Transfer - Entertainment,Bank ATM
+2025-03-24 14:41:23,TXN000103,ACC005,Fee,Shopping,-705.97,63593.76,Fee - Shopping,Online Shop
+2025-07-01 14:41:23,TXN000104,ACC004,Withdrawal,Healthcare,-1605.77,25775.23,Withdrawal - Healthcare,Direct Deposit
+2025-02-18 14:41:23,TXN000105,ACC003,Refund,Salary,3955.28,35362.58,Refund - Salary,Bank ATM
+2025-04-13 14:41:23,TXN000106,ACC005,Interest,Entertainment,3483.99,67077.74,Interest - Entertainment,Bank ATM
+2025-04-24 14:41:23,TXN000107,ACC001,Deposit,Transportation,1185.82,63238.43,Deposit - Transportation,Online Shop
+2025-02-28 14:41:23,TXN000108,ACC005,Transfer,Investment,-482.95,66594.79,Transfer - Investment,
+2025-05-24 14:41:23,TXN000109,ACC003,Fee,Investment,-578.29,34784.3,Fee - Investment,Store A
+2025-06-28 14:41:23,TXN000110,ACC003,Deposit,Loan,4759.3,39543.6,Deposit - Loan,Store B
+2025-06-22 14:41:23,TXN000111,ACC004,Transfer,Insurance,-982.46,24792.77,Transfer - Insurance,
+2025-06-02 14:41:23,TXN000112,ACC002,Transfer,Groceries,-112.73,33166.16,Transfer - Groceries,Online Shop
+2025-08-05 14:41:23,TXN000113,ACC001,Refund,Transportation,3517.35,66755.77,Refund - Transportation,Bank ATM
+2025-07-21 14:41:23,TXN000114,ACC001,Refund,Transportation,2400.05,69155.82,Refund - Transportation,Store B
+2025-08-03 14:41:23,TXN000115,ACC003,Interest,Investment,659.03,40202.62,Interest - Investment,Bank ATM
+2025-07-29 14:41:23,TXN000116,ACC005,Fee,Salary,-345.87,66248.92,Fee - Salary,
+2025-05-31 14:41:23,TXN000117,ACC001,Withdrawal,Utilities,-266.47,68889.35,Withdrawal - Utilities,Direct Deposit
+2025-06-20 14:41:23,TXN000118,ACC005,Payment,Investment,-1821.58,64427.34,Payment - Investment,Direct Deposit
+2025-04-29 14:41:23,TXN000119,ACC003,Refund,Insurance,395.13,40597.75,Refund - Insurance,
+2025-07-22 14:41:23,TXN000120,ACC002,Fee,Entertainment,-566.06,32600.1,Fee - Entertainment,Store B
+2025-07-03 14:41:23,TXN000121,ACC005,Deposit,Groceries,113.11,64540.45,Deposit - Groceries,Direct Deposit
+2025-04-18 14:41:23,TXN000122,ACC003,Deposit,Entertainment,1511.71,42109.47,Deposit - Entertainment,Bank ATM
+2025-07-29 14:41:23,TXN000123,ACC002,Transfer,Insurance,482.63,33082.72,Transfer - Insurance,
+2025-07-09 14:41:23,TXN000124,ACC003,Interest,Groceries,449.91,42559.38,Interest - Groceries,Online Shop
+2025-03-17 14:41:23,TXN000125,ACC005,Transfer,Investment,521.83,65062.28,Transfer - Investment,Bank ATM
+2025-06-08 14:41:23,TXN000126,ACC005,Refund,Investment,2245.02,67307.29,Refund - Investment,Bank ATM
+2025-05-26 14:41:23,TXN000127,ACC005,Transfer,Salary,306.03,67613.33,Transfer - Salary,Direct Deposit
+2025-03-19 14:41:23,TXN000128,ACC001,Interest,Transportation,2923.61,71812.96,Interest - Transportation,
+2025-07-03 14:41:23,TXN000129,ACC004,Refund,Investment,4588.76,29381.53,Refund - Investment,Direct Deposit
+2025-04-27 14:41:23,TXN000130,ACC004,Deposit,Investment,1805.01,31186.53,Deposit - Investment,
+2025-07-21 14:41:23,TXN000131,ACC002,Transfer,Shopping,-359.4,32723.33,Transfer - Shopping,
+2025-03-29 14:41:23,TXN000132,ACC001,Payment,Utilities,-229.31,71583.65,Payment - Utilities,
+2025-05-05 14:41:23,TXN000133,ACC005,Interest,Salary,5712.97,73326.29,Interest - Salary,Store B
+2025-04-06 14:41:23,TXN000134,ACC003,Refund,Investment,3164.5,45723.88,Refund - Investment,
+2025-06-25 14:41:23,TXN000135,ACC003,Refund,Groceries,4645.6,50369.47,Refund - Groceries,
+2025-04-14 14:41:23,TXN000136,ACC001,Deposit,Insurance,4016.64,75600.29,Deposit - Insurance,
+2025-05-29 14:41:23,TXN000137,ACC005,Deposit,Loan,2099.15,75425.45,Deposit - Loan,Store A
+2025-04-20 14:41:23,TXN000138,ACC001,Fee,Groceries,-229.15,75371.14,Fee - Groceries,Online Shop
+2025-05-02 14:41:23,TXN000139,ACC004,Payment,Entertainment,-940.73,30245.8,Payment - Entertainment,Store B
+2025-03-16 14:41:23,TXN000140,ACC005,Fee,Groceries,-119.06,75306.39,Fee - Groceries,
+2025-05-02 14:41:23,TXN000141,ACC003,Interest,Loan,1409.15,51778.62,Interest - Loan,
+2025-06-01 14:41:23,TXN000142,ACC005,Refund,Investment,4339.78,79646.16,Refund - Investment,Bank ATM
+2025-05-20 14:41:23,TXN000143,ACC003,Refund,Loan,1948.33,53726.95,Refund - Loan,
+2025-06-29 14:41:23,TXN000144,ACC002,Refund,Shopping,1244.46,33967.78,Refund - Shopping,
+2025-08-05 14:41:23,TXN000145,ACC003,Fee,Investment,-1425.19,52301.76,Fee - Investment,
+2025-05-10 14:41:23,TXN000146,ACC002,Payment,Salary,-296.18,33671.6,Payment - Salary,
+2025-05-24 14:41:23,TXN000147,ACC001,Interest,Investment,588.59,75959.72,Interest - Investment,
+2025-08-13 14:41:23,TXN000148,ACC002,Payment,Groceries,-245.38,33426.22,Payment - Groceries,Direct Deposit
+2025-02-20 14:41:23,TXN000149,ACC004,Fee,Utilities,-440.94,29804.86,Fee - Utilities,
+2025-05-11 14:41:23,TXN000150,ACC003,Fee,Investment,-1751.15,50550.61,Fee - Investment,Store A
+2025-06-17 14:41:23,TXN000151,ACC003,Withdrawal,Utilities,-139.38,50411.23,Withdrawal - Utilities,Store A
+2025-04-25 14:41:23,TXN000152,ACC002,Fee,Transportation,-1811.68,31614.55,Fee - Transportation,Store A
+2025-06-02 14:41:23,TXN000153,ACC003,Transfer,Shopping,319.78,50731.01,Transfer - Shopping,
+2025-07-01 14:41:23,TXN000154,ACC002,Withdrawal,Utilities,-253.02,31361.53,Withdrawal - Utilities,Bank ATM
+2025-03-20 14:41:23,TXN000155,ACC002,Withdrawal,Investment,-1293.91,30067.61,Withdrawal - Investment,
+2025-08-14 14:41:23,TXN000156,ACC004,Transfer,Loan,166.48,29971.34,Transfer - Loan,
+2025-03-19 14:41:23,TXN000157,ACC003,Fee,Shopping,-1396.11,49334.9,Fee - Shopping,Online Shop
+2025-06-27 14:41:23,TXN000158,ACC004,Interest,Investment,622.6,30593.94,Interest - Investment,Online Shop
+2025-03-22 14:41:23,TXN000159,ACC003,Fee,Transportation,-92.78,49242.12,Fee - Transportation,
+2025-05-07 14:41:23,TXN000160,ACC003,Deposit,Insurance,4338.83,53580.95,Deposit - Insurance,
+2025-08-04 14:41:23,TXN000161,ACC005,Fee,Investment,-1674.04,77972.13,Fee - Investment,
+2025-06-19 14:41:23,TXN000162,ACC005,Interest,Healthcare,1173.12,79145.25,Interest - Healthcare,Online Shop
+2025-02-24 14:41:23,TXN000163,ACC002,Fee,Utilities,-358.54,29709.08,Fee - Utilities,Bank ATM
+2025-08-08 14:41:23,TXN000164,ACC005,Transfer,Groceries,918.67,80063.91,Transfer - Groceries,Bank ATM
+2025-07-03 14:41:23,TXN000165,ACC002,Withdrawal,Loan,-1759.1,27949.98,Withdrawal - Loan,Direct Deposit
+2025-06-08 14:41:23,TXN000166,ACC002,Transfer,Investment,-771.9,27178.08,Transfer - Investment,Store A
+2025-04-19 14:41:23,TXN000167,ACC001,Withdrawal,Entertainment,-1727.27,74232.45,Withdrawal - Entertainment,
+2025-05-07 14:41:23,TXN000168,ACC005,Transfer,Utilities,-112.53,79951.39,Transfer - Utilities,Bank ATM
+2025-05-14 14:41:23,TXN000169,ACC003,Refund,Shopping,4129.84,57710.79,Refund - Shopping,
+2025-07-20 14:41:23,TXN000170,ACC002,Payment,Salary,-1258.12,25919.96,Payment - Salary,
+2025-05-25 14:41:23,TXN000171,ACC005,Withdrawal,Utilities,-285.71,79665.68,Withdrawal - Utilities,
+2025-03-03 14:41:23,TXN000172,ACC004,Deposit,Groceries,322.2,30916.14,Deposit - Groceries,Bank ATM
+2025-07-18 14:41:23,TXN000173,ACC001,Withdrawal,Loan,-314.54,73917.91,Withdrawal - Loan,
+2025-02-19 14:41:23,TXN000174,ACC005,Payment,Insurance,-161.81,79503.87,Payment - Insurance,Store A
+2025-04-13 14:41:23,TXN000175,ACC005,Payment,Transportation,-113.8,79390.08,Payment - Transportation,Bank ATM
+2025-04-25 14:41:23,TXN000176,ACC002,Interest,Healthcare,586.84,26506.8,Interest - Healthcare,Direct Deposit
+2025-03-04 14:41:23,TXN000177,ACC003,Deposit,Shopping,1451.82,59162.61,Deposit - Shopping,
+2025-04-22 14:41:23,TXN000178,ACC001,Fee,Entertainment,-1301.32,72616.58,Fee - Entertainment,Store A
+2025-08-04 14:41:23,TXN000179,ACC003,Withdrawal,Groceries,-101.3,59061.31,Withdrawal - Groceries,
+2025-03-28 14:41:23,TXN000180,ACC002,Refund,Entertainment,4083.96,30590.76,Refund - Entertainment,Store B
+2025-03-17 14:41:23,TXN000181,ACC001,Transfer,Groceries,586.19,73202.78,Transfer - Groceries,
+2025-07-19 14:41:23,TXN000182,ACC001,Withdrawal,Salary,-748.57,72454.2,Withdrawal - Salary,
+2025-03-19 14:41:23,TXN000183,ACC003,Deposit,Groceries,1400.3,60461.61,Deposit - Groceries,Bank ATM
+2025-04-04 14:41:23,TXN000184,ACC001,Fee,Utilities,-411.21,72043.0,Fee - Utilities,Store A
+2025-04-23 14:41:23,TXN000185,ACC005,Withdrawal,Insurance,-413.29,78976.78,Withdrawal - Insurance,
+2025-04-05 14:41:23,TXN000186,ACC003,Payment,Salary,-168.61,60293.0,Payment - Salary,Bank ATM
+2025-04-29 14:41:23,TXN000187,ACC001,Payment,Investment,-193.31,71849.69,Payment - Investment,Direct Deposit
+2025-07-10 14:41:23,TXN000188,ACC001,Withdrawal,Transportation,-1267.42,70582.27,Withdrawal - Transportation,
+2025-05-25 14:41:23,TXN000189,ACC004,Refund,Loan,1545.0,32461.14,Refund - Loan,Bank ATM
+2025-07-22 14:41:23,TXN000190,ACC001,Interest,Loan,3632.12,74214.39,Interest - Loan,Bank ATM
+2025-06-19 14:41:23,TXN000191,ACC004,Transfer,Investment,-474.39,31986.75,Transfer - Investment,Bank ATM
+2025-05-28 14:41:23,TXN000192,ACC003,Transfer,Groceries,-160.42,60132.58,Transfer - Groceries,
+2025-07-24 14:41:23,TXN000193,ACC004,Deposit,Healthcare,4077.67,36064.42,Deposit - Healthcare,Direct Deposit
+2025-03-26 14:41:23,TXN000194,ACC005,Transfer,Utilities,-418.24,78558.55,Transfer - Utilities,Bank ATM
+2025-08-03 14:41:23,TXN000195,ACC003,Refund,Transportation,1823.07,61955.65,Refund - Transportation,Store B
+2025-07-08 14:41:23,TXN000196,ACC004,Withdrawal,Utilities,-322.51,35741.91,Withdrawal - Utilities,Online Shop
+2025-03-23 14:41:23,TXN000197,ACC002,Interest,Shopping,4241.26,34832.02,Interest - Shopping,
+2025-03-10 14:41:23,TXN000198,ACC005,Fee,Loan,-101.19,78457.35,Fee - Loan,
+2025-02-20 14:41:23,TXN000199,ACC003,Deposit,Groceries,1439.02,63394.67,Deposit - Groceries,
+2025-05-22 14:41:23,TXN000200,ACC003,Deposit,Groceries,4362.33,67757.0,Deposit - Groceries,Bank ATM
+2025-07-30 14:41:23,TXN000201,ACC002,Fee,Salary,-228.93,34603.09,Fee - Salary,Bank ATM
+2025-05-01 14:41:23,TXN000202,ACC004,Transfer,Groceries,-380.47,35361.44,Transfer - Groceries,Direct Deposit
+2025-03-17 14:41:23,TXN000203,ACC001,Deposit,Groceries,871.31,75085.69,Deposit - Groceries,
+2025-07-27 14:41:23,TXN000204,ACC003,Payment,Shopping,-997.04,66759.96,Payment - Shopping,Online Shop
+2025-06-22 14:41:23,TXN000205,ACC005,Deposit,Healthcare,2206.58,80663.93,Deposit - Healthcare,
+2025-03-18 14:41:23,TXN000206,ACC004,Refund,Transportation,322.55,35683.98,Refund - Transportation,Direct Deposit
+2025-08-02 14:41:23,TXN000207,ACC001,Withdrawal,Transportation,-1893.38,73192.31,Withdrawal - Transportation,
+2025-06-12 14:41:23,TXN000208,ACC003,Transfer,Utilities,547.65,67307.6,Transfer - Utilities,Store B
+2025-05-11 14:41:23,TXN000209,ACC005,Fee,Entertainment,-1025.51,79638.42,Fee - Entertainment,
+2025-05-18 14:41:23,TXN000210,ACC001,Payment,Salary,-900.63,72291.68,Payment - Salary,Store A
+2025-05-28 14:41:23,TXN000211,ACC005,Payment,Insurance,-356.06,79282.36,Payment - Insurance,Bank ATM
+2025-08-11 14:41:23,TXN000212,ACC003,Withdrawal,Insurance,-375.84,66931.76,Withdrawal - Insurance,Bank ATM
+2025-07-20 14:41:23,TXN000213,ACC002,Payment,Insurance,-131.46,34471.63,Payment - Insurance,
+2025-05-22 14:41:23,TXN000214,ACC002,Transfer,Groceries,559.43,35031.07,Transfer - Groceries,Direct Deposit
+2025-06-28 14:41:23,TXN000215,ACC003,Transfer,Groceries,192.52,67124.28,Transfer - Groceries,Store B
+2025-03-15 14:41:23,TXN000216,ACC002,Interest,Utilities,968.02,35999.08,Interest - Utilities,
+2025-04-12 14:41:23,TXN000217,ACC004,Interest,Insurance,3823.4,39507.38,Interest - Insurance,Direct Deposit
+2025-03-05 14:41:23,TXN000218,ACC005,Transfer,Healthcare,495.79,79778.15,Transfer - Healthcare,
+2025-05-31 14:41:23,TXN000219,ACC003,Refund,Salary,3370.95,70495.24,Refund - Salary,Store A
+2025-08-02 14:41:23,TXN000220,ACC003,Interest,Transportation,475.98,70971.22,Interest - Transportation,
+2025-07-24 14:41:23,TXN000221,ACC005,Refund,Loan,1983.96,81762.11,Refund - Loan,
+2025-08-06 14:41:23,TXN000222,ACC004,Interest,Insurance,3294.0,42801.38,Interest - Insurance,Bank ATM
+2025-04-10 14:41:23,TXN000223,ACC002,Deposit,Investment,607.16,36606.24,Deposit - Investment,
+2025-05-21 14:41:23,TXN000224,ACC001,Refund,Groceries,291.8,72583.48,Refund - Groceries,
+2025-04-26 14:41:23,TXN000225,ACC005,Refund,Insurance,877.86,82639.97,Refund - Insurance,Online Shop
+2025-05-09 14:41:23,TXN000226,ACC004,Interest,Healthcare,3426.6,46227.98,Interest - Healthcare,
+2025-03-04 14:41:23,TXN000227,ACC003,Deposit,Healthcare,563.08,71534.3,Deposit - Healthcare,Online Shop
+2025-06-13 14:41:23,TXN000228,ACC005,Interest,Groceries,1733.47,84373.44,Interest - Groceries,Store B
+2025-05-19 14:41:23,TXN000229,ACC003,Fee,Shopping,-301.46,71232.84,Fee - Shopping,
+2025-07-26 14:41:23,TXN000230,ACC003,Refund,Shopping,3253.12,74485.96,Refund - Shopping,Store B
+2025-02-26 14:41:23,TXN000231,ACC005,Deposit,Shopping,2591.59,86965.03,Deposit - Shopping,Online Shop
+2025-07-01 14:41:23,TXN000232,ACC002,Transfer,Investment,303.89,36910.13,Transfer - Investment,Store A
+2025-06-02 14:41:23,TXN000233,ACC001,Refund,Loan,4192.09,76775.57,Refund - Loan,
+2025-08-07 14:41:23,TXN000234,ACC003,Interest,Insurance,742.14,75228.1,Interest - Insurance,Store B
+2025-07-01 14:41:23,TXN000235,ACC005,Interest,Groceries,3633.8,90598.83,Interest - Groceries,Online Shop
+2025-02-24 14:41:23,TXN000236,ACC002,Payment,Insurance,-399.41,36510.71,Payment - Insurance,Direct Deposit
+2025-06-16 14:41:23,TXN000237,ACC003,Interest,Investment,4529.47,79757.57,Interest - Investment,
+2025-03-23 14:41:23,TXN000238,ACC004,Payment,Transportation,-1567.34,44660.64,Payment - Transportation,Bank ATM
+2025-07-06 14:41:23,TXN000239,ACC002,Interest,Insurance,778.15,37288.87,Interest - Insurance,
+2025-04-15 14:41:23,TXN000240,ACC003,Refund,Utilities,3585.86,83343.44,Refund - Utilities,Store A
+2025-06-05 14:41:23,TXN000241,ACC001,Interest,Groceries,1436.68,78212.25,Interest - Groceries,
+2025-07-10 14:41:23,TXN000242,ACC004,Deposit,Entertainment,4101.85,48762.49,Deposit - Entertainment,
+2025-08-10 14:41:23,TXN000243,ACC004,Deposit,Shopping,2559.83,51322.32,Deposit - Shopping,Store A
+2025-05-13 14:41:23,TXN000244,ACC002,Deposit,Healthcare,4661.05,41949.91,Deposit - Healthcare,
+2025-03-03 14:41:23,TXN000245,ACC003,Interest,Groceries,774.24,84117.68,Interest - Groceries,Bank ATM
+2025-02-19 14:41:23,TXN000246,ACC002,Interest,Investment,2298.15,44248.06,Interest - Investment,Store A
+2025-08-12 14:41:23,TXN000247,ACC003,Withdrawal,Groceries,-231.81,83885.87,Withdrawal - Groceries,Store A
+2025-06-04 14:41:23,TXN000248,ACC002,Transfer,Utilities,314.6,44562.66,Transfer - Utilities,Direct Deposit
+2025-04-21 14:41:23,TXN000249,ACC001,Deposit,Investment,3024.02,81236.27,Deposit - Investment,Direct Deposit
+2025-03-22 14:41:23,TXN000250,ACC002,Fee,Groceries,-50.39,44512.27,Fee - Groceries,Direct Deposit
+2025-05-02 14:41:23,TXN000251,ACC002,Fee,Utilities,-244.24,44268.02,Fee - Utilities,
+2025-03-30 14:41:23,TXN000252,ACC005,Interest,Loan,2815.34,93414.18,Interest - Loan,Bank ATM
+2025-08-05 14:41:23,TXN000253,ACC004,Transfer,Transportation,421.38,51743.71,Transfer - Transportation,Store B
+2025-03-01 14:41:23,TXN000254,ACC001,Interest,Insurance,3702.42,84938.68,Interest - Insurance,Store A
+2025-05-18 14:41:23,TXN000255,ACC005,Transfer,Groceries,-982.74,92431.44,Transfer - Groceries,Store B
+2025-07-13 14:41:23,TXN000256,ACC001,Fee,Investment,-122.12,84816.56,Fee - Investment,Store B
+2025-08-06 14:41:23,TXN000257,ACC003,Transfer,Loan,-990.21,82895.66,Transfer - Loan,Online Shop
+2025-08-07 14:41:23,TXN000258,ACC002,Transfer,Healthcare,879.22,45147.24,Transfer - Healthcare,Store A
+2025-05-14 14:41:23,TXN000259,ACC004,Payment,Investment,-1794.54,49949.16,Payment - Investment,Store B
+2025-04-11 14:41:23,TXN000260,ACC004,Transfer,Loan,-821.03,49128.13,Transfer - Loan,
+2025-07-27 14:41:23,TXN000261,ACC004,Refund,Groceries,2772.82,51900.96,Refund - Groceries,Store A
+2025-05-25 14:41:23,TXN000262,ACC003,Transfer,Investment,-249.98,82645.68,Transfer - Investment,Bank ATM
+2025-08-06 14:41:23,TXN000263,ACC003,Refund,Shopping,1445.32,84091.0,Refund - Shopping,
+2025-08-02 14:41:23,TXN000264,ACC001,Fee,Shopping,-758.46,84058.11,Fee - Shopping,
+2025-02-24 14:41:23,TXN000265,ACC002,Deposit,Groceries,4258.48,49405.72,Deposit - Groceries,Bank ATM
+2025-08-08 14:41:23,TXN000266,ACC002,Deposit,Entertainment,3914.73,53320.45,Deposit - Entertainment,Bank ATM
+2025-03-24 14:41:23,TXN000267,ACC001,Refund,Groceries,3427.4,87485.51,Refund - Groceries,
+2025-05-13 14:41:23,TXN000268,ACC004,Interest,Utilities,2912.22,54813.17,Interest - Utilities,Bank ATM
+2025-05-28 14:41:23,TXN000269,ACC003,Withdrawal,Utilities,-174.42,83916.58,Withdrawal - Utilities,Direct Deposit
+2025-07-17 14:41:23,TXN000270,ACC003,Interest,Transportation,3549.79,87466.37,Interest - Transportation,Direct Deposit
+2025-06-04 14:41:23,TXN000271,ACC004,Withdrawal,Utilities,-129.62,54683.55,Withdrawal - Utilities,
+2025-04-25 14:41:23,TXN000272,ACC001,Interest,Healthcare,3372.41,90857.93,Interest - Healthcare,
+2025-03-29 14:41:23,TXN000273,ACC005,Transfer,Transportation,740.63,93172.07,Transfer - Transportation,
+2025-03-06 14:41:23,TXN000274,ACC002,Interest,Healthcare,2592.9,55913.35,Interest - Healthcare,Store B
+2025-07-12 14:41:23,TXN000275,ACC002,Interest,Investment,228.79,56142.14,Interest - Investment,Online Shop
+2025-04-19 14:41:23,TXN000276,ACC005,Withdrawal,Insurance,-126.3,93045.77,Withdrawal - Insurance,
+2025-04-16 14:41:23,TXN000277,ACC005,Payment,Shopping,-1655.51,91390.26,Payment - Shopping,Online Shop
+2025-03-05 14:41:23,TXN000278,ACC001,Payment,Investment,-1376.21,89481.71,Payment - Investment,Direct Deposit
+2025-03-06 14:41:23,TXN000279,ACC005,Withdrawal,Groceries,-277.68,91112.58,Withdrawal - Groceries,Store A
+2025-04-06 14:41:23,TXN000280,ACC002,Transfer,Groceries,390.39,56532.54,Transfer - Groceries,
+2025-05-20 14:41:23,TXN000281,ACC005,Transfer,Utilities,-276.67,90835.91,Transfer - Utilities,
+2025-06-07 14:41:23,TXN000282,ACC002,Fee,Transportation,-1248.14,55284.4,Fee - Transportation,
+2025-07-04 14:41:23,TXN000283,ACC005,Refund,Groceries,938.88,91774.79,Refund - Groceries,Direct Deposit
+2025-05-22 14:41:23,TXN000284,ACC005,Deposit,Salary,7742.73,99517.52,Deposit - Salary,
+2025-06-10 14:41:23,TXN000285,ACC002,Interest,Insurance,2141.28,57425.68,Interest - Insurance,Bank ATM
+2025-03-09 14:41:23,TXN000286,ACC005,Transfer,Transportation,-320.39,99197.13,Transfer - Transportation,
+2025-05-05 14:41:23,TXN000287,ACC003,Payment,Utilities,-163.23,87303.13,Payment - Utilities,Bank ATM
+2025-06-25 14:41:23,TXN000288,ACC003,Refund,Groceries,1631.65,88934.79,Refund - Groceries,
+2025-05-20 14:41:23,TXN000289,ACC004,Withdrawal,Healthcare,-1054.21,53629.34,Withdrawal - Healthcare,Store B
+2025-04-19 14:41:23,TXN000290,ACC001,Transfer,Investment,226.79,89708.5,Transfer - Investment,Bank ATM
+2025-03-12 14:41:23,TXN000291,ACC004,Withdrawal,Groceries,-283.44,53345.9,Withdrawal - Groceries,
+2025-06-29 14:41:23,TXN000292,ACC002,Payment,Loan,-960.29,56465.39,Payment - Loan,
+2025-04-11 14:41:23,TXN000293,ACC001,Deposit,Shopping,2576.68,92285.18,Deposit - Shopping,
+2025-06-22 14:41:23,TXN000294,ACC005,Transfer,Salary,353.22,99550.35,Transfer - Salary,
+2025-02-25 14:41:23,TXN000295,ACC004,Transfer,Loan,862.46,54208.36,Transfer - Loan,Online Shop
+2025-05-15 14:41:23,TXN000296,ACC004,Transfer,Salary,-146.04,54062.32,Transfer - Salary,Online Shop
+2025-03-28 14:41:23,TXN000297,ACC003,Deposit,Shopping,2570.85,91505.64,Deposit - Shopping,
+2025-06-06 14:41:23,TXN000298,ACC005,Fee,Insurance,-490.03,99060.32,Fee - Insurance,Online Shop
+2025-03-27 14:41:23,TXN000299,ACC003,Interest,Groceries,1075.38,92581.02,Interest - Groceries,Direct Deposit
+2025-08-06 14:41:23,TXN000300,ACC001,Deposit,Groceries,3596.6,95881.78,Deposit - Groceries,
+2025-04-06 14:41:23,TXN000301,ACC004,Withdrawal,Insurance,-155.91,53906.4,Withdrawal - Insurance,
+2025-05-27 14:41:23,TXN000302,ACC002,Payment,Insurance,-219.69,56245.69,Payment - Insurance,Direct Deposit
+2025-04-02 14:41:23,TXN000303,ACC004,Fee,Insurance,-426.3,53480.1,Fee - Insurance,
+2025-07-19 14:41:23,TXN000304,ACC004,Refund,Transportation,4004.1,57484.2,Refund - Transportation,
+2025-02-21 14:41:23,TXN000305,ACC001,Refund,Investment,1401.1,97282.88,Refund - Investment,Direct Deposit
+2025-03-22 14:41:23,TXN000306,ACC002,Fee,Salary,-1187.87,55057.82,Fee - Salary,
+2025-03-11 14:41:23,TXN000307,ACC004,Withdrawal,Entertainment,-111.56,57372.64,Withdrawal - Entertainment,
+2025-07-19 14:41:23,TXN000308,ACC002,Deposit,Investment,1637.09,56694.92,Deposit - Investment,
+2025-06-25 14:41:23,TXN000309,ACC004,Refund,Insurance,4610.55,61983.19,Refund - Insurance,
+2025-08-01 14:41:23,TXN000310,ACC002,Refund,Entertainment,2848.35,59543.26,Refund - Entertainment,
+2025-04-16 14:41:23,TXN000311,ACC005,Payment,Healthcare,-1915.54,97144.78,Payment - Healthcare,Direct Deposit
+2025-05-21 14:41:23,TXN000312,ACC005,Transfer,Transportation,-273.04,96871.75,Transfer - Transportation,Direct Deposit
+2025-06-01 14:41:23,TXN000313,ACC002,Transfer,Transportation,721.22,60264.48,Transfer - Transportation,Bank ATM
+2025-05-19 14:41:23,TXN000314,ACC005,Interest,Transportation,1510.17,98381.91,Interest - Transportation,Direct Deposit
+2025-05-11 14:41:23,TXN000315,ACC004,Interest,Healthcare,4777.58,66760.78,Interest - Healthcare,
+2025-06-03 14:41:23,TXN000316,ACC001,Transfer,Utilities,-931.61,96351.27,Transfer - Utilities,
+2025-04-16 14:41:23,TXN000317,ACC002,Withdrawal,Loan,-578.71,59685.77,Withdrawal - Loan,Online Shop
+2025-07-12 14:41:23,TXN000318,ACC001,Refund,Insurance,1272.48,97623.75,Refund - Insurance,Direct Deposit
+2025-06-20 14:41:23,TXN000319,ACC002,Deposit,Utilities,2125.18,61810.95,Deposit - Utilities,
+2025-07-22 14:41:23,TXN000320,ACC002,Deposit,Loan,4891.76,66702.71,Deposit - Loan,
+2025-04-17 14:41:23,TXN000321,ACC004,Fee,Entertainment,-1524.03,65236.75,Fee - Entertainment,Online Shop
+2025-03-04 14:41:23,TXN000322,ACC001,Interest,Utilities,3296.26,100920.02,Interest - Utilities,
+2025-08-07 14:41:23,TXN000323,ACC002,Payment,Groceries,-59.08,66643.62,Payment - Groceries,
+2025-04-12 14:41:23,TXN000324,ACC002,Fee,Transportation,-1759.65,64883.97,Fee - Transportation,Direct Deposit
+2025-03-15 14:41:23,TXN000325,ACC001,Transfer,Transportation,-990.19,99929.83,Transfer - Transportation,Bank ATM
+2025-07-13 14:41:23,TXN000326,ACC005,Payment,Transportation,-425.98,97955.93,Payment - Transportation,Store B
+2025-04-21 14:41:23,TXN000327,ACC003,Fee,Groceries,-134.28,92446.74,Fee - Groceries,
+2025-06-28 14:41:23,TXN000328,ACC002,Refund,Shopping,4152.25,69036.22,Refund - Shopping,Store A
+2025-05-06 14:41:23,TXN000329,ACC001,Withdrawal,Groceries,-283.96,99645.87,Withdrawal - Groceries,Bank ATM
+2025-06-17 14:41:23,TXN000330,ACC004,Interest,Transportation,4774.77,70011.52,Interest - Transportation,
+2025-03-23 14:41:23,TXN000331,ACC001,Transfer,Healthcare,155.91,99801.78,Transfer - Healthcare,Online Shop
+2025-07-07 14:41:23,TXN000332,ACC004,Fee,Loan,-1850.06,68161.46,Fee - Loan,
+2025-05-29 14:41:23,TXN000333,ACC001,Fee,Transportation,-766.71,99035.07,Fee - Transportation,Store B
+2025-04-16 14:41:23,TXN000334,ACC002,Payment,Insurance,-380.78,68655.45,Payment - Insurance,
+2025-04-01 14:41:23,TXN000335,ACC002,Interest,Entertainment,3433.68,72089.12,Interest - Entertainment,Store A
+2025-04-04 14:41:23,TXN000336,ACC004,Refund,Healthcare,482.7,68644.17,Refund - Healthcare,Store A
+2025-03-29 14:41:23,TXN000337,ACC005,Withdrawal,Insurance,-165.81,97790.12,Withdrawal - Insurance,
+2025-04-25 14:41:23,TXN000338,ACC001,Fee,Entertainment,-1447.99,97587.08,Fee - Entertainment,Direct Deposit
+2025-04-24 14:41:23,TXN000339,ACC001,Payment,Groceries,-164.2,97422.88,Payment - Groceries,Bank ATM
+2025-02-25 14:41:23,TXN000340,ACC003,Fee,Salary,-822.1,91624.64,Fee - Salary,
+2025-06-22 14:41:23,TXN000341,ACC005,Deposit,Salary,6501.92,104292.04,Deposit - Salary,Store A
+2025-07-30 14:41:23,TXN000342,ACC004,Deposit,Transportation,2103.45,70747.61,Deposit - Transportation,
+2025-03-05 14:41:23,TXN000343,ACC004,Transfer,Shopping,-882.66,69864.96,Transfer - Shopping,
+2025-05-12 14:41:23,TXN000344,ACC001,Fee,Loan,-309.33,97113.55,Fee - Loan,
+2025-07-17 14:41:23,TXN000345,ACC002,Refund,Shopping,2691.33,74780.45,Refund - Shopping,
+2025-06-20 14:41:23,TXN000346,ACC001,Interest,Salary,5315.02,102428.57,Interest - Salary,
+2025-04-30 14:41:23,TXN000347,ACC005,Payment,Entertainment,-532.65,103759.39,Payment - Entertainment,Online Shop
+2025-06-29 14:41:23,TXN000348,ACC001,Deposit,Shopping,3113.12,105541.7,Deposit - Shopping,
+2025-08-12 14:41:23,TXN000349,ACC002,Withdrawal,Utilities,-113.43,74667.02,Withdrawal - Utilities,
+2025-08-04 14:41:23,TXN000350,ACC002,Fee,Salary,-834.42,73832.6,Fee - Salary,Store B
+2025-08-02 14:41:23,TXN000351,ACC002,Refund,Transportation,1247.39,75080.0,Refund - Transportation,
+2025-03-22 14:41:23,TXN000352,ACC003,Refund,Insurance,3885.44,95510.08,Refund - Insurance,
+2025-06-17 14:41:23,TXN000353,ACC003,Withdrawal,Loan,-481.03,95029.05,Withdrawal - Loan,Store A
+2025-03-27 14:41:23,TXN000354,ACC005,Fee,Groceries,-156.8,103602.59,Fee - Groceries,Online Shop
+2025-03-05 14:41:23,TXN000355,ACC004,Interest,Loan,1661.8,71526.75,Interest - Loan,Store B
+2025-06-01 14:41:23,TXN000356,ACC004,Withdrawal,Loan,-973.36,70553.39,Withdrawal - Loan,
+2025-06-01 14:41:23,TXN000357,ACC002,Interest,Investment,4582.23,79662.23,Interest - Investment,Bank ATM
+2025-03-27 14:41:23,TXN000358,ACC005,Withdrawal,Shopping,-523.57,103079.02,Withdrawal - Shopping,
+2025-07-27 14:41:23,TXN000359,ACC004,Interest,Healthcare,553.07,71106.47,Interest - Healthcare,
+2025-06-29 14:41:23,TXN000360,ACC001,Transfer,Shopping,886.26,106427.96,Transfer - Shopping,Direct Deposit
+2025-02-26 14:41:23,TXN000361,ACC005,Withdrawal,Investment,-457.33,102621.68,Withdrawal - Investment,
+2025-05-31 14:41:23,TXN000362,ACC001,Withdrawal,Entertainment,-1926.05,104501.9,Withdrawal - Entertainment,Bank ATM
+2025-06-15 14:41:23,TXN000363,ACC005,Fee,Entertainment,-823.43,101798.25,Fee - Entertainment,Online Shop
+2025-06-05 14:41:23,TXN000364,ACC004,Payment,Loan,-1315.01,69791.46,Payment - Loan,Online Shop
+2025-04-07 14:41:23,TXN000365,ACC004,Payment,Utilities,-388.97,69402.49,Payment - Utilities,
+2025-05-27 14:41:23,TXN000366,ACC002,Transfer,Healthcare,-141.14,79521.08,Transfer - Healthcare,
+2025-07-10 14:41:23,TXN000367,ACC001,Transfer,Loan,-365.67,104136.23,Transfer - Loan,Store B
+2025-05-11 14:41:23,TXN000368,ACC005,Interest,Entertainment,2546.58,104344.83,Interest - Entertainment,
+2025-05-22 14:41:23,TXN000369,ACC003,Interest,Investment,4835.89,99864.94,Interest - Investment,Bank ATM
+2025-04-21 14:41:23,TXN000370,ACC002,Fee,Healthcare,-380.07,79141.02,Fee - Healthcare,
+2025-04-13 14:41:23,TXN000371,ACC002,Refund,Salary,7195.34,86336.36,Refund - Salary,
+2025-08-04 14:41:23,TXN000372,ACC001,Payment,Groceries,-107.86,104028.37,Payment - Groceries,
+2025-08-14 14:41:23,TXN000373,ACC002,Refund,Investment,1928.68,88265.04,Refund - Investment,
+2025-03-12 14:41:23,TXN000374,ACC004,Fee,Investment,-80.68,69321.82,Fee - Investment,Bank ATM
+2025-08-13 14:41:23,TXN000375,ACC001,Refund,Transportation,2725.12,106753.49,Refund - Transportation,Direct Deposit
+2025-02-19 14:41:23,TXN000376,ACC004,Interest,Groceries,624.38,69946.2,Interest - Groceries,Store B
+2025-06-16 14:41:23,TXN000377,ACC002,Refund,Loan,1336.85,89601.89,Refund - Loan,Bank ATM
+2025-07-27 14:41:23,TXN000378,ACC003,Payment,Investment,-1151.75,98713.19,Payment - Investment,
+2025-06-20 14:41:23,TXN000379,ACC003,Fee,Utilities,-443.29,98269.9,Fee - Utilities,
+2025-07-24 14:41:23,TXN000380,ACC004,Payment,Shopping,-1127.77,68818.43,Payment - Shopping,Store A
+2025-02-18 14:41:23,TXN000381,ACC002,Deposit,Investment,4242.12,93844.01,Deposit - Investment,Online Shop
+2025-03-25 14:41:23,TXN000382,ACC001,Refund,Salary,7506.36,114259.85,Refund - Salary,Direct Deposit
+2025-04-17 14:41:23,TXN000383,ACC003,Deposit,Utilities,3453.7,101723.6,Deposit - Utilities,Direct Deposit
+2025-03-25 14:41:23,TXN000384,ACC001,Withdrawal,Healthcare,-80.53,114179.32,Withdrawal - Healthcare,Store B
+2025-05-07 14:41:23,TXN000385,ACC001,Transfer,Groceries,610.03,114789.35,Transfer - Groceries,
+2025-02-24 14:41:23,TXN000386,ACC005,Transfer,Shopping,811.45,105156.28,Transfer - Shopping,Store A
+2025-04-10 14:41:23,TXN000387,ACC003,Deposit,Utilities,2241.73,103965.33,Deposit - Utilities,
+2025-05-21 14:41:23,TXN000388,ACC005,Interest,Insurance,4778.81,109935.08,Interest - Insurance,Online Shop
+2025-08-09 14:41:23,TXN000389,ACC003,Interest,Investment,2503.96,106469.29,Interest - Investment,Bank ATM
+2025-04-28 14:41:23,TXN000390,ACC002,Fee,Insurance,-134.28,93709.73,Fee - Insurance,Store B
+2025-07-29 14:41:23,TXN000391,ACC001,Transfer,Groceries,-740.51,114048.84,Transfer - Groceries,
+2025-05-09 14:41:23,TXN000392,ACC003,Transfer,Utilities,104.68,106573.96,Transfer - Utilities,Online Shop
+2025-06-08 14:41:23,TXN000393,ACC001,Withdrawal,Utilities,-279.54,113769.3,Withdrawal - Utilities,Bank ATM
+2025-07-21 14:41:23,TXN000394,ACC001,Deposit,Healthcare,2815.68,116584.98,Deposit - Healthcare,Online Shop
+2025-05-10 14:41:23,TXN000395,ACC001,Transfer,Shopping,-801.25,115783.73,Transfer - Shopping,
+2025-03-26 14:41:23,TXN000396,ACC002,Refund,Loan,930.96,94640.69,Refund - Loan,Store B
+2025-06-09 14:41:23,TXN000397,ACC003,Transfer,Investment,156.94,106730.9,Transfer - Investment,Bank ATM
+2025-06-01 14:41:23,TXN000398,ACC004,Interest,Utilities,1869.51,70687.94,Interest - Utilities,
+2025-03-09 14:41:23,TXN000399,ACC004,Refund,Insurance,1058.19,71746.13,Refund - Insurance,Online Shop
+2025-08-15 14:41:23,TXN000400,ACC004,Transfer,Insurance,-823.67,70922.46,Transfer - Insurance,Online Shop
+2025-04-28 14:41:23,TXN000401,ACC005,Withdrawal,Transportation,-675.3,109259.79,Withdrawal - Transportation,
+2025-06-26 14:41:23,TXN000402,ACC004,Transfer,Groceries,-971.85,69950.61,Transfer - Groceries,
+2025-03-07 14:41:23,TXN000403,ACC004,Refund,Entertainment,1696.84,71647.45,Refund - Entertainment,Bank ATM
+2025-05-15 14:41:23,TXN000404,ACC001,Refund,Entertainment,3001.91,118785.64,Refund - Entertainment,
+2025-03-29 14:41:23,TXN000405,ACC001,Fee,Investment,-1888.8,116896.84,Fee - Investment,Online Shop
+2025-02-20 14:41:23,TXN000406,ACC001,Interest,Shopping,3397.59,120294.43,Interest - Shopping,Online Shop
+2025-06-16 14:41:23,TXN000407,ACC003,Fee,Groceries,-247.27,106483.63,Fee - Groceries,Direct Deposit
+2025-04-16 14:41:23,TXN000408,ACC005,Payment,Loan,-1037.89,108221.89,Payment - Loan,
+2025-02-20 14:41:23,TXN000409,ACC004,Refund,Salary,4797.65,76445.1,Refund - Salary,
+2025-04-01 14:41:23,TXN000410,ACC005,Fee,Utilities,-199.29,108022.6,Fee - Utilities,Store B
+2025-03-04 14:41:23,TXN000411,ACC005,Deposit,Insurance,4919.68,112942.28,Deposit - Insurance,Bank ATM
+2025-05-24 14:41:23,TXN000412,ACC004,Deposit,Salary,4110.01,80555.1,Deposit - Salary,
+2025-03-27 14:41:23,TXN000413,ACC005,Fee,Insurance,-249.65,112692.63,Fee - Insurance,
+2025-03-19 14:41:23,TXN000414,ACC005,Withdrawal,Healthcare,-1995.52,110697.11,Withdrawal - Healthcare,Online Shop
+2025-05-02 14:41:23,TXN000415,ACC001,Deposit,Groceries,1806.81,122101.24,Deposit - Groceries,Store B
+2025-04-05 14:41:23,TXN000416,ACC004,Transfer,Investment,494.35,81049.45,Transfer - Investment,Online Shop
+2025-07-30 14:41:23,TXN000417,ACC003,Deposit,Utilities,210.67,106694.3,Deposit - Utilities,Store A
+2025-02-24 14:41:23,TXN000418,ACC002,Fee,Entertainment,-1056.19,93584.5,Fee - Entertainment,Online Shop
+2025-03-26 14:41:23,TXN000419,ACC004,Payment,Entertainment,-1605.62,79443.83,Payment - Entertainment,Store B
+2025-03-06 14:41:23,TXN000420,ACC004,Payment,Salary,-1487.91,77955.92,Payment - Salary,
+2025-04-23 14:41:23,TXN000421,ACC005,Payment,Shopping,-58.68,110638.43,Payment - Shopping,Online Shop
+2025-02-17 14:41:23,TXN000422,ACC001,Refund,Utilities,4017.56,126118.8,Refund - Utilities,Online Shop
+2025-05-25 14:41:23,TXN000423,ACC002,Payment,Utilities,-445.05,93139.44,Payment - Utilities,
+2025-05-28 14:41:23,TXN000424,ACC005,Payment,Insurance,-145.69,110492.74,Payment - Insurance,Bank ATM
+2025-03-11 14:41:23,TXN000425,ACC002,Interest,Transportation,4601.54,97740.99,Interest - Transportation,
+2025-07-13 14:41:23,TXN000426,ACC003,Deposit,Entertainment,1596.36,108290.66,Deposit - Entertainment,
+2025-07-11 14:41:23,TXN000427,ACC005,Payment,Shopping,-1213.03,109279.71,Payment - Shopping,Bank ATM
+2025-06-30 14:41:23,TXN000428,ACC004,Fee,Loan,-1402.19,76553.73,Fee - Loan,Store B
+2025-03-27 14:41:23,TXN000429,ACC002,Payment,Transportation,-323.58,97417.41,Payment - Transportation,Bank ATM
+2025-03-11 14:41:23,TXN000430,ACC001,Interest,Healthcare,4764.03,130882.82,Interest - Healthcare,Store B
+2025-05-10 14:41:23,TXN000431,ACC005,Refund,Investment,2104.76,111384.47,Refund - Investment,
+2025-04-25 14:41:23,TXN000432,ACC004,Withdrawal,Utilities,-418.35,76135.37,Withdrawal - Utilities,Store A
+2025-06-07 14:41:23,TXN000433,ACC002,Refund,Transportation,924.22,98341.63,Refund - Transportation,
+2025-04-12 14:41:23,TXN000434,ACC005,Refund,Utilities,2906.3,114290.77,Refund - Utilities,Direct Deposit
+2025-05-15 14:41:23,TXN000435,ACC005,Interest,Salary,5206.83,119497.6,Interest - Salary,Bank ATM
+2025-07-21 14:41:23,TXN000436,ACC002,Transfer,Salary,-336.53,98005.1,Transfer - Salary,
+2025-07-25 14:41:23,TXN000437,ACC004,Interest,Utilities,3900.6,80035.97,Interest - Utilities,
+2025-03-19 14:41:23,TXN000438,ACC003,Interest,Insurance,3200.58,111491.24,Interest - Insurance,Store B
+2025-06-25 14:41:23,TXN000439,ACC002,Interest,Salary,5661.4,103666.5,Interest - Salary,Store B
+2025-05-26 14:41:23,TXN000440,ACC003,Transfer,Insurance,-957.16,110534.08,Transfer - Insurance,
+2025-07-23 14:41:23,TXN000441,ACC002,Interest,Shopping,4601.97,108268.47,Interest - Shopping,
+2025-03-02 14:41:23,TXN000442,ACC002,Fee,Groceries,-227.85,108040.62,Fee - Groceries,
+2025-02-24 14:41:23,TXN000443,ACC004,Payment,Groceries,-117.18,79918.79,Payment - Groceries,Bank ATM
+2025-07-28 14:41:23,TXN000444,ACC001,Payment,Loan,-1512.11,129370.71,Payment - Loan,Online Shop
+2025-04-22 14:41:23,TXN000445,ACC004,Transfer,Insurance,882.02,80800.81,Transfer - Insurance,
+2025-07-24 14:41:23,TXN000446,ACC004,Fee,Healthcare,-1707.71,79093.1,Fee - Healthcare,
+2025-05-07 14:41:23,TXN000447,ACC002,Payment,Entertainment,-1014.69,107025.93,Payment - Entertainment,Online Shop
+2025-05-22 14:41:23,TXN000448,ACC005,Refund,Groceries,2874.1,122371.7,Refund - Groceries,Online Shop
+2025-02-23 14:41:23,TXN000449,ACC001,Deposit,Utilities,3168.28,132538.99,Deposit - Utilities,
+2025-08-12 14:41:23,TXN000450,ACC001,Interest,Groceries,2262.3,134801.29,Interest - Groceries,Bank ATM
+2025-06-26 14:41:23,TXN000451,ACC002,Fee,Transportation,-360.01,106665.92,Fee - Transportation,
+2025-06-07 14:41:23,TXN000452,ACC001,Fee,Healthcare,-538.26,134263.03,Fee - Healthcare,
+2025-07-05 14:41:23,TXN000453,ACC001,Payment,Transportation,-1465.68,132797.35,Payment - Transportation,
+2025-04-29 14:41:23,TXN000454,ACC001,Fee,Utilities,-290.72,132506.63,Fee - Utilities,Store B
+2025-04-06 14:41:23,TXN000455,ACC004,Deposit,Salary,7085.55,86178.65,Deposit - Salary,
+2025-04-30 14:41:23,TXN000456,ACC002,Payment,Utilities,-135.73,106530.19,Payment - Utilities,
+2025-07-21 14:41:23,TXN000457,ACC003,Transfer,Transportation,444.45,110978.53,Transfer - Transportation,
+2025-07-13 14:41:23,TXN000458,ACC002,Deposit,Loan,2860.13,109390.32,Deposit - Loan,Store B
+2025-04-26 14:41:23,TXN000459,ACC003,Fee,Entertainment,-1274.76,109703.77,Fee - Entertainment,Bank ATM
+2025-03-12 14:41:23,TXN000460,ACC004,Interest,Entertainment,524.77,86703.42,Interest - Entertainment,Store A
+2025-03-19 14:41:23,TXN000461,ACC004,Transfer,Shopping,-811.97,85891.45,Transfer - Shopping,
+2025-07-26 14:41:23,TXN000462,ACC002,Refund,Insurance,3040.04,112430.35,Refund - Insurance,
+2025-08-10 14:41:23,TXN000463,ACC003,Withdrawal,Loan,-1233.51,108470.27,Withdrawal - Loan,Bank ATM
+2025-06-02 14:41:23,TXN000464,ACC001,Interest,Entertainment,2524.95,135031.58,Interest - Entertainment,Bank ATM
+2025-03-06 14:41:23,TXN000465,ACC005,Deposit,Loan,4454.75,126826.45,Deposit - Loan,Online Shop
+2025-05-27 14:41:23,TXN000466,ACC002,Payment,Insurance,-318.54,112111.81,Payment - Insurance,Bank ATM
+2025-07-29 14:41:23,TXN000467,ACC001,Refund,Utilities,167.59,135199.17,Refund - Utilities,Store A
+2025-05-07 14:41:23,TXN000468,ACC005,Transfer,Loan,-481.22,126345.23,Transfer - Loan,
+2025-04-01 14:41:23,TXN000469,ACC005,Refund,Groceries,1459.59,127804.82,Refund - Groceries,Direct Deposit
+2025-06-25 14:41:23,TXN000470,ACC002,Refund,Healthcare,2014.58,114126.4,Refund - Healthcare,
+2025-02-23 14:41:23,TXN000471,ACC001,Transfer,Shopping,152.12,135351.29,Transfer - Shopping,Bank ATM
+2025-07-18 14:41:23,TXN000472,ACC004,Refund,Insurance,369.64,86261.09,Refund - Insurance,
+2025-07-03 14:41:23,TXN000473,ACC001,Deposit,Groceries,3537.35,138888.63,Deposit - Groceries,Online Shop
+2025-04-05 14:41:23,TXN000474,ACC005,Interest,Transportation,918.12,128722.94,Interest - Transportation,Online Shop
+2025-07-17 14:41:23,TXN000475,ACC001,Transfer,Shopping,-571.47,138317.16,Transfer - Shopping,Direct Deposit
+2025-03-09 14:41:23,TXN000476,ACC001,Payment,Investment,-1046.02,137271.14,Payment - Investment,Direct Deposit
+2025-07-05 14:41:23,TXN000477,ACC003,Withdrawal,Transportation,-1557.99,106912.28,Withdrawal - Transportation,
+2025-02-25 14:41:23,TXN000478,ACC001,Withdrawal,Loan,-55.01,137216.13,Withdrawal - Loan,
+2025-08-13 14:41:23,TXN000479,ACC002,Deposit,Investment,1883.48,116009.88,Deposit - Investment,
+2025-07-02 14:41:23,TXN000480,ACC001,Refund,Shopping,1200.13,138416.26,Refund - Shopping,
+2025-05-27 14:41:23,TXN000481,ACC003,Interest,Utilities,2900.53,109812.8,Interest - Utilities,
+2025-08-03 14:41:23,TXN000482,ACC002,Withdrawal,Loan,-1963.76,114046.12,Withdrawal - Loan,
+2025-07-30 14:41:23,TXN000483,ACC004,Interest,Transportation,3890.28,90151.37,Interest - Transportation,Store A
+2025-03-28 14:41:23,TXN000484,ACC004,Deposit,Healthcare,1083.29,91234.66,Deposit - Healthcare,Online Shop
+2025-03-10 14:41:23,TXN000485,ACC002,Payment,Healthcare,-1203.8,112842.33,Payment - Healthcare,Store B
+2025-03-30 14:41:23,TXN000486,ACC002,Withdrawal,Salary,-1868.18,110974.15,Withdrawal - Salary,Direct Deposit
+2025-05-20 14:41:23,TXN000487,ACC001,Transfer,Salary,-864.11,137552.15,Transfer - Salary,
+2025-07-21 14:41:23,TXN000488,ACC002,Refund,Entertainment,2157.1,113131.25,Refund - Entertainment,
+2025-07-11 14:41:23,TXN000489,ACC003,Deposit,Salary,7486.44,117299.24,Deposit - Salary,
+2025-05-13 14:41:23,TXN000490,ACC004,Fee,Utilities,-302.17,90932.49,Fee - Utilities,Bank ATM
+2025-07-28 14:41:23,TXN000491,ACC005,Refund,Salary,7821.09,136544.03,Refund - Salary,Online Shop
+2025-05-28 14:41:23,TXN000492,ACC004,Fee,Healthcare,-670.21,90262.28,Fee - Healthcare,Store A
+2025-06-26 14:41:23,TXN000493,ACC002,Interest,Insurance,633.97,113765.22,Interest - Insurance,Bank ATM
+2025-04-19 14:41:23,TXN000494,ACC003,Payment,Utilities,-485.85,116813.39,Payment - Utilities,Online Shop
+2025-04-20 14:41:23,TXN000495,ACC003,Interest,Utilities,543.06,117356.45,Interest - Utilities,
+2025-05-31 14:41:23,TXN000496,ACC005,Deposit,Entertainment,4196.03,140740.06,Deposit - Entertainment,Store A
+2025-06-14 14:41:23,TXN000497,ACC003,Payment,Loan,-145.45,117210.99,Payment - Loan,Store B
+2025-08-09 14:41:23,TXN000498,ACC004,Interest,Investment,2824.17,93086.45,Interest - Investment,Store A
+2025-04-20 14:41:23,TXN000499,ACC001,Interest,Groceries,695.12,138247.27,Interest - Groceries,Store B
+2025-07-14 14:41:23,TXN000500,ACC002,Interest,Shopping,1923.97,115689.19,Interest - Shopping,
+2025-07-26 14:41:23,TXN000501,ACC005,Refund,Transportation,4595.4,145335.46,Refund - Transportation,Store A
+2025-06-27 14:41:23,TXN000502,ACC004,Interest,Groceries,550.7,93637.15,Interest - Groceries,
+2025-05-24 14:41:23,TXN000503,ACC001,Deposit,Investment,348.12,138595.4,Deposit - Investment,
+2025-04-28 14:41:23,TXN000504,ACC004,Payment,Salary,-796.32,92840.82,Payment - Salary,Online Shop
+2025-06-23 14:41:23,TXN000505,ACC002,Transfer,Transportation,-895.08,114794.11,Transfer - Transportation,Direct Deposit
+2025-03-12 14:41:23,TXN000506,ACC002,Fee,Transportation,-1022.84,113771.27,Fee - Transportation,
+2025-04-16 14:41:23,TXN000507,ACC001,Deposit,Transportation,1976.77,140572.17,Deposit - Transportation,
+2025-04-04 14:41:23,TXN000508,ACC002,Fee,Loan,-1599.95,112171.32,Fee - Loan,
+2025-05-17 14:41:23,TXN000509,ACC004,Refund,Investment,1785.77,94626.59,Refund - Investment,Online Shop
+2025-05-09 14:41:23,TXN000510,ACC003,Withdrawal,Salary,-671.81,116539.18,Withdrawal - Salary,Online Shop
+2025-08-02 14:41:23,TXN000511,ACC004,Refund,Healthcare,3857.53,98484.12,Refund - Healthcare,
+2025-07-07 14:41:23,TXN000512,ACC001,Withdrawal,Entertainment,-569.73,140002.44,Withdrawal - Entertainment,
+2025-08-02 14:41:23,TXN000513,ACC002,Refund,Shopping,1838.54,114009.86,Refund - Shopping,
+2025-07-03 14:41:23,TXN000514,ACC002,Withdrawal,Insurance,-395.24,113614.62,Withdrawal - Insurance,Direct Deposit
+2025-08-09 14:41:23,TXN000515,ACC003,Refund,Insurance,796.3,117335.48,Refund - Insurance,
+2025-04-12 14:41:23,TXN000516,ACC005,Transfer,Groceries,-134.17,145201.3,Transfer - Groceries,Direct Deposit
+2025-06-21 14:41:23,TXN000517,ACC001,Refund,Investment,103.35,140105.79,Refund - Investment,
+2025-06-26 14:41:23,TXN000518,ACC002,Transfer,Groceries,-153.6,113461.02,Transfer - Groceries,
+2025-07-11 14:41:23,TXN000519,ACC001,Interest,Loan,4317.28,144423.07,Interest - Loan,
+2025-05-13 14:41:23,TXN000520,ACC004,Refund,Utilities,1749.15,100233.27,Refund - Utilities,Store B
+2025-04-27 14:41:23,TXN000521,ACC004,Fee,Healthcare,-389.7,99843.57,Fee - Healthcare,
+2025-02-20 14:41:23,TXN000522,ACC005,Interest,Healthcare,1193.86,146395.16,Interest - Healthcare,Store B
+2025-05-12 14:41:23,TXN000523,ACC003,Fee,Transportation,-298.33,117037.16,Fee - Transportation,
+2025-02-18 14:41:23,TXN000524,ACC005,Payment,Insurance,-340.96,146054.2,Payment - Insurance,
+2025-03-13 14:41:23,TXN000525,ACC002,Fee,Insurance,-298.47,113162.55,Fee - Insurance,Store A
+2025-06-17 14:41:23,TXN000526,ACC003,Transfer,Groceries,839.5,117876.65,Transfer - Groceries,
+2025-05-23 14:41:23,TXN000527,ACC004,Deposit,Transportation,1127.45,100971.02,Deposit - Transportation,Online Shop
+2025-06-12 14:41:23,TXN000528,ACC001,Fee,Salary,-143.89,144279.19,Fee - Salary,Bank ATM
+2025-07-05 14:41:23,TXN000529,ACC004,Payment,Shopping,-734.9,100236.12,Payment - Shopping,Bank ATM
+2025-03-22 14:41:23,TXN000530,ACC002,Withdrawal,Investment,-193.73,112968.81,Withdrawal - Investment,
+2025-06-02 14:41:23,TXN000531,ACC001,Transfer,Transportation,166.78,144445.97,Transfer - Transportation,Bank ATM
+2025-07-06 14:41:23,TXN000532,ACC001,Refund,Utilities,1755.96,146201.92,Refund - Utilities,
+2025-04-15 14:41:23,TXN000533,ACC001,Payment,Groceries,-158.55,146043.37,Payment - Groceries,Online Shop
+2025-06-25 14:41:23,TXN000534,ACC002,Payment,Loan,-1457.97,111510.84,Payment - Loan,
+2025-06-10 14:41:23,TXN000535,ACC003,Transfer,Entertainment,144.67,118021.32,Transfer - Entertainment,Bank ATM
+2025-07-08 14:41:23,TXN000536,ACC001,Transfer,Salary,-178.87,145864.51,Transfer - Salary,
+2025-03-09 14:41:23,TXN000537,ACC005,Payment,Entertainment,-239.12,145815.08,Payment - Entertainment,
+2025-06-03 14:41:23,TXN000538,ACC001,Payment,Utilities,-258.99,145605.52,Payment - Utilities,
+2025-06-10 14:41:23,TXN000539,ACC001,Fee,Loan,-805.68,144799.84,Fee - Loan,Bank ATM
+2025-05-14 14:41:23,TXN000540,ACC002,Payment,Salary,-563.43,110947.41,Payment - Salary,Store B
+2025-06-09 14:41:23,TXN000541,ACC005,Deposit,Groceries,3785.95,149601.03,Deposit - Groceries,Store A
+2025-02-26 14:41:23,TXN000542,ACC003,Interest,Loan,2128.53,120149.86,Interest - Loan,
+2025-06-19 14:41:23,TXN000543,ACC005,Deposit,Shopping,4110.19,153711.22,Deposit - Shopping,Direct Deposit
+2025-02-22 14:41:23,TXN000544,ACC004,Refund,Entertainment,2433.69,102669.81,Refund - Entertainment,
+2025-08-08 14:41:23,TXN000545,ACC005,Refund,Loan,4022.21,157733.42,Refund - Loan,Direct Deposit
+2025-07-10 14:41:23,TXN000546,ACC001,Interest,Investment,947.11,145746.95,Interest - Investment,
+2025-06-23 14:41:23,TXN000547,ACC002,Withdrawal,Salary,-875.58,110071.83,Withdrawal - Salary,
+2025-04-27 14:41:23,TXN000548,ACC002,Interest,Groceries,4187.13,114258.96,Interest - Groceries,
+2025-07-30 14:41:23,TXN000549,ACC001,Payment,Loan,-824.84,144922.11,Payment - Loan,Online Shop
+2025-04-05 14:41:23,TXN000550,ACC004,Interest,Salary,6115.29,108785.1,Interest - Salary,Bank ATM
+2025-07-19 14:41:23,TXN000551,ACC004,Withdrawal,Groceries,-195.67,108589.43,Withdrawal - Groceries,
+2025-07-22 14:41:23,TXN000552,ACC001,Refund,Utilities,3950.15,148872.26,Refund - Utilities,
+2025-05-20 14:41:23,TXN000553,ACC004,Transfer,Shopping,-614.82,107974.61,Transfer - Shopping,Store B
+2025-06-07 14:41:23,TXN000554,ACC004,Withdrawal,Insurance,-377.46,107597.14,Withdrawal - Insurance,Online Shop
+2025-02-21 14:41:23,TXN000555,ACC002,Deposit,Investment,4612.09,118871.05,Deposit - Investment,
+2025-08-11 14:41:23,TXN000556,ACC003,Interest,Transportation,1623.65,121773.51,Interest - Transportation,
+2025-02-19 14:41:23,TXN000557,ACC001,Interest,Entertainment,758.49,149630.75,Interest - Entertainment,
+2025-04-25 14:41:23,TXN000558,ACC003,Transfer,Shopping,269.14,122042.65,Transfer - Shopping,Bank ATM
+2025-04-14 14:41:23,TXN000559,ACC005,Interest,Healthcare,4122.99,161856.41,Interest - Healthcare,Store B
+2025-07-31 14:41:23,TXN000560,ACC003,Fee,Loan,-836.6,121206.05,Fee - Loan,
+2025-04-04 14:41:23,TXN000561,ACC005,Deposit,Groceries,1044.54,162900.95,Deposit - Groceries,
+2025-08-02 14:41:23,TXN000562,ACC002,Deposit,Investment,347.74,119218.79,Deposit - Investment,Store B
+2025-06-07 14:41:23,TXN000563,ACC003,Interest,Investment,2575.12,123781.17,Interest - Investment,Store A
+2025-02-23 14:41:23,TXN000564,ACC001,Withdrawal,Healthcare,-1003.13,148627.62,Withdrawal - Healthcare,Bank ATM
+2025-03-19 14:41:23,TXN000565,ACC005,Transfer,Healthcare,853.89,163754.84,Transfer - Healthcare,
+2025-07-24 14:41:23,TXN000566,ACC003,Deposit,Shopping,343.29,124124.46,Deposit - Shopping,
+2025-06-23 14:41:23,TXN000567,ACC002,Fee,Entertainment,-1371.51,117847.29,Fee - Entertainment,Bank ATM
+2025-04-07 14:41:23,TXN000568,ACC001,Interest,Salary,3661.57,152289.19,Interest - Salary,Store A
+2025-06-20 14:41:23,TXN000569,ACC003,Refund,Transportation,3592.43,127716.89,Refund - Transportation,
+2025-06-07 14:41:23,TXN000570,ACC004,Payment,Healthcare,-945.05,106652.1,Payment - Healthcare,Online Shop
+2025-02-24 14:41:23,TXN000571,ACC005,Interest,Insurance,2046.05,165800.88,Interest - Insurance,Direct Deposit
+2025-02-28 14:41:23,TXN000572,ACC003,Refund,Insurance,3084.35,130801.23,Refund - Insurance,Store A
+2025-04-15 14:41:23,TXN000573,ACC001,Transfer,Transportation,-875.34,151413.84,Transfer - Transportation,
+2025-03-03 14:41:23,TXN000574,ACC003,Withdrawal,Groceries,-110.08,130691.16,Withdrawal - Groceries,Direct Deposit
+2025-05-05 14:41:23,TXN000575,ACC003,Fee,Groceries,-213.85,130477.31,Fee - Groceries,
+2025-06-11 14:41:23,TXN000576,ACC004,Payment,Shopping,-1486.63,105165.47,Payment - Shopping,Direct Deposit
+2025-06-29 14:41:23,TXN000577,ACC003,Fee,Entertainment,-1388.32,129088.99,Fee - Entertainment,Bank ATM
+2025-02-26 14:41:23,TXN000578,ACC003,Refund,Transportation,4242.55,133331.54,Refund - Transportation,
+2025-03-27 14:41:23,TXN000579,ACC002,Transfer,Utilities,-215.15,117632.14,Transfer - Utilities,Direct Deposit
+2025-07-01 14:41:23,TXN000580,ACC003,Fee,Utilities,-189.33,133142.21,Fee - Utilities,
+2025-05-01 14:41:23,TXN000581,ACC003,Transfer,Transportation,-517.38,132624.83,Transfer - Transportation,Store A
+2025-03-07 14:41:23,TXN000582,ACC005,Refund,Insurance,448.96,166249.84,Refund - Insurance,
+2025-04-10 14:41:23,TXN000583,ACC001,Interest,Shopping,2696.21,154110.05,Interest - Shopping,Store B
+2025-07-12 14:41:23,TXN000584,ACC002,Transfer,Shopping,-228.9,117403.24,Transfer - Shopping,
+2025-07-01 14:41:23,TXN000585,ACC001,Payment,Healthcare,-1280.51,152829.54,Payment - Healthcare,
+2025-08-02 14:41:23,TXN000586,ACC001,Payment,Transportation,-458.3,152371.24,Payment - Transportation,
+2025-03-22 14:41:23,TXN000587,ACC002,Payment,Utilities,-273.48,117129.75,Payment - Utilities,Bank ATM
+2025-04-16 14:41:23,TXN000588,ACC004,Deposit,Salary,6653.3,111818.77,Deposit - Salary,
+2025-05-26 14:41:23,TXN000589,ACC005,Withdrawal,Salary,-1369.66,164880.18,Withdrawal - Salary,Store B
+2025-06-20 14:41:23,TXN000590,ACC003,Transfer,Groceries,445.2,133070.02,Transfer - Groceries,Store B
+2025-07-31 14:41:23,TXN000591,ACC001,Transfer,Transportation,-755.05,151616.2,Transfer - Transportation,Online Shop
+2025-04-27 14:41:23,TXN000592,ACC002,Transfer,Investment,-775.1,116354.65,Transfer - Investment,Bank ATM
+2025-08-12 14:41:23,TXN000593,ACC002,Withdrawal,Groceries,-55.48,116299.17,Withdrawal - Groceries,Store A
+2025-05-15 14:41:23,TXN000594,ACC001,Payment,Transportation,-1553.94,150062.26,Payment - Transportation,Direct Deposit
+2025-08-04 14:41:23,TXN000595,ACC001,Fee,Salary,-144.06,149918.2,Fee - Salary,Bank ATM
+2025-05-11 14:41:23,TXN000596,ACC001,Refund,Transportation,2424.54,152342.74,Refund - Transportation,
+2025-02-22 14:41:23,TXN000597,ACC001,Transfer,Shopping,696.23,153038.98,Transfer - Shopping,Direct Deposit
+2025-02-18 14:41:23,TXN000598,ACC002,Payment,Utilities,-347.08,115952.09,Payment - Utilities,Store A
+2025-04-11 14:41:23,TXN000599,ACC002,Refund,Entertainment,3912.0,119864.09,Refund - Entertainment,
+2025-06-26 14:41:23,TXN000600,ACC003,Fee,Shopping,-625.93,132444.09,Fee - Shopping,Bank ATM
+2025-06-24 14:41:23,TXN000601,ACC004,Transfer,Entertainment,111.47,111930.24,Transfer - Entertainment,Store A
+2025-03-23 14:41:23,TXN000602,ACC004,Withdrawal,Utilities,-130.02,111800.22,Withdrawal - Utilities,
+2025-06-12 14:41:23,TXN000603,ACC002,Payment,Transportation,-565.04,119299.04,Payment - Transportation,Store B
+2025-08-06 14:41:23,TXN000604,ACC003,Transfer,Healthcare,-764.69,131679.4,Transfer - Healthcare,Store A
+2025-08-14 14:41:23,TXN000605,ACC002,Fee,Groceries,-273.63,119025.41,Fee - Groceries,
+2025-06-09 14:41:23,TXN000606,ACC001,Transfer,Healthcare,202.45,153241.43,Transfer - Healthcare,Bank ATM
+2025-06-08 14:41:23,TXN000607,ACC004,Fee,Investment,-1609.8,110190.42,Fee - Investment,Store B
+2025-07-19 14:41:23,TXN000608,ACC002,Fee,Salary,-1964.06,117061.35,Fee - Salary,
+2025-07-21 14:41:23,TXN000609,ACC004,Refund,Investment,4031.1,114221.51,Refund - Investment,Store B
+2025-03-13 14:41:23,TXN000610,ACC004,Interest,Healthcare,3095.66,117317.17,Interest - Healthcare,
+2025-07-14 14:41:23,TXN000611,ACC004,Payment,Utilities,-276.28,117040.9,Payment - Utilities,
+2025-05-28 14:41:23,TXN000612,ACC001,Fee,Loan,-1546.68,151694.74,Fee - Loan,Direct Deposit
+2025-06-20 14:41:23,TXN000613,ACC003,Refund,Loan,3472.38,135151.78,Refund - Loan,Bank ATM
+2025-02-28 14:41:23,TXN000614,ACC002,Payment,Healthcare,-1344.24,115717.12,Payment - Healthcare,Store B
+2025-03-27 14:41:23,TXN000615,ACC005,Deposit,Salary,3784.64,168664.82,Deposit - Salary,
+2025-04-12 14:41:23,TXN000616,ACC002,Deposit,Investment,1671.11,117388.22,Deposit - Investment,Online Shop
+2025-08-04 14:41:23,TXN000617,ACC005,Withdrawal,Loan,-1304.47,167360.35,Withdrawal - Loan,Store B
+2025-07-27 14:41:23,TXN000618,ACC004,Payment,Insurance,-442.64,116598.26,Payment - Insurance,Store A
+2025-04-11 14:41:23,TXN000619,ACC001,Deposit,Shopping,2120.46,153815.2,Deposit - Shopping,Store A
+2025-07-24 14:41:23,TXN000620,ACC005,Refund,Transportation,4461.54,171821.89,Refund - Transportation,
+2025-02-26 14:41:23,TXN000621,ACC004,Transfer,Healthcare,834.93,117433.19,Transfer - Healthcare,
+2025-05-24 14:41:23,TXN000622,ACC005,Interest,Insurance,3039.76,174861.65,Interest - Insurance,
+2025-05-15 14:41:23,TXN000623,ACC004,Deposit,Utilities,3820.67,121253.86,Deposit - Utilities,Online Shop
+2025-05-18 14:41:23,TXN000624,ACC003,Refund,Loan,1932.06,137083.85,Refund - Loan,Store B
+2025-04-12 14:41:23,TXN000625,ACC002,Interest,Shopping,624.11,118012.33,Interest - Shopping,Store B
+2025-07-17 14:41:23,TXN000626,ACC004,Withdrawal,Investment,-1657.88,119595.98,Withdrawal - Investment,Online Shop
+2025-07-20 14:41:23,TXN000627,ACC004,Deposit,Insurance,703.77,120299.75,Deposit - Insurance,
+2025-04-21 14:41:23,TXN000628,ACC005,Refund,Groceries,4822.89,179684.54,Refund - Groceries,
+2025-08-04 14:41:23,TXN000629,ACC005,Payment,Insurance,-303.33,179381.21,Payment - Insurance,
+2025-07-02 14:41:23,TXN000630,ACC005,Withdrawal,Groceries,-214.38,179166.83,Withdrawal - Groceries,Online Shop
+2025-04-09 14:41:23,TXN000631,ACC004,Payment,Insurance,-404.95,119894.8,Payment - Insurance,Online Shop
+2025-06-02 14:41:23,TXN000632,ACC004,Interest,Groceries,777.08,120671.88,Interest - Groceries,
+2025-04-07 14:41:23,TXN000633,ACC003,Interest,Loan,4317.47,141401.31,Interest - Loan,
+2025-03-28 14:41:23,TXN000634,ACC002,Withdrawal,Entertainment,-1267.13,116745.21,Withdrawal - Entertainment,Online Shop
+2025-02-25 14:41:23,TXN000635,ACC002,Fee,Groceries,-223.58,116521.63,Fee - Groceries,Store A
+2025-05-18 14:41:23,TXN000636,ACC005,Payment,Insurance,-366.86,178799.97,Payment - Insurance,
+2025-04-02 14:41:23,TXN000637,ACC003,Interest,Shopping,4060.69,145462.01,Interest - Shopping,Store A
+2025-05-11 14:41:23,TXN000638,ACC002,Deposit,Salary,6750.93,123272.55,Deposit - Salary,Online Shop
+2025-02-23 14:41:23,TXN000639,ACC003,Withdrawal,Salary,-1396.66,144065.35,Withdrawal - Salary,Direct Deposit
+2025-08-08 14:41:23,TXN000640,ACC003,Interest,Investment,602.15,144667.5,Interest - Investment,
+2025-03-26 14:41:23,TXN000641,ACC002,Fee,Loan,-808.33,122464.22,Fee - Loan,
+2025-06-04 14:41:23,TXN000642,ACC001,Payment,Shopping,-862.3,152952.9,Payment - Shopping,
+2025-02-22 14:41:23,TXN000643,ACC003,Refund,Salary,4256.71,148924.21,Refund - Salary,Bank ATM
+2025-06-20 14:41:23,TXN000644,ACC003,Interest,Insurance,2778.41,151702.62,Interest - Insurance,
+2025-06-28 14:41:23,TXN000645,ACC003,Payment,Groceries,-68.62,151634.0,Payment - Groceries,
+2025-04-07 14:41:23,TXN000646,ACC001,Payment,Salary,-885.59,152067.31,Payment - Salary,Store B
+2025-07-06 14:41:23,TXN000647,ACC005,Interest,Transportation,127.66,178927.63,Interest - Transportation,Store B
+2025-08-06 14:41:23,TXN000648,ACC002,Transfer,Insurance,796.29,123260.52,Transfer - Insurance,
+2025-05-31 14:41:23,TXN000649,ACC004,Interest,Insurance,2795.78,123467.67,Interest - Insurance,
+2025-05-27 14:41:23,TXN000650,ACC005,Withdrawal,Groceries,-246.56,178681.06,Withdrawal - Groceries,Direct Deposit
+2025-04-01 14:41:23,TXN000651,ACC004,Deposit,Healthcare,1183.87,124651.54,Deposit - Healthcare,Online Shop
+2025-05-24 14:41:23,TXN000652,ACC003,Transfer,Entertainment,-996.97,150637.03,Transfer - Entertainment,
+2025-03-03 14:41:23,TXN000653,ACC001,Deposit,Healthcare,2283.77,154351.08,Deposit - Healthcare,
+2025-03-12 14:41:23,TXN000654,ACC005,Withdrawal,Salary,-1380.98,177300.09,Withdrawal - Salary,Store A
+2025-05-10 14:41:23,TXN000655,ACC003,Refund,Transportation,221.06,150858.09,Refund - Transportation,Online Shop
+2025-04-07 14:41:23,TXN000656,ACC005,Payment,Investment,-135.51,177164.58,Payment - Investment,
+2025-06-28 14:41:23,TXN000657,ACC003,Refund,Utilities,4746.24,155604.33,Refund - Utilities,Direct Deposit
+2025-04-02 14:41:23,TXN000658,ACC001,Fee,Utilities,-351.81,153999.27,Fee - Utilities,
+2025-04-30 14:41:23,TXN000659,ACC001,Withdrawal,Loan,-1666.06,152333.21,Withdrawal - Loan,
+2025-04-27 14:41:23,TXN000660,ACC001,Fee,Groceries,-229.22,152104.0,Fee - Groceries,Store A
+2025-08-03 14:41:23,TXN000661,ACC002,Interest,Transportation,2834.61,126095.13,Interest - Transportation,Store B
+2025-06-11 14:41:23,TXN000662,ACC004,Payment,Investment,-1278.92,123372.62,Payment - Investment,Store A
+2025-05-09 14:41:23,TXN000663,ACC001,Refund,Salary,6091.75,158195.74,Refund - Salary,
+2025-03-20 14:41:23,TXN000664,ACC001,Fee,Utilities,-301.13,157894.61,Fee - Utilities,
+2025-05-31 14:41:23,TXN000665,ACC005,Deposit,Transportation,3849.84,181014.42,Deposit - Transportation,Bank ATM
+2025-02-28 14:41:23,TXN000666,ACC001,Payment,Groceries,-84.1,157810.51,Payment - Groceries,Direct Deposit
+2025-06-02 14:41:23,TXN000667,ACC002,Transfer,Healthcare,598.17,126693.3,Transfer - Healthcare,Store A
+2025-08-06 14:41:23,TXN000668,ACC001,Refund,Insurance,2031.0,159841.51,Refund - Insurance,Store A
+2025-05-30 14:41:23,TXN000669,ACC002,Fee,Healthcare,-462.89,126230.42,Fee - Healthcare,
+2025-04-07 14:41:23,TXN000670,ACC002,Withdrawal,Groceries,-258.69,125971.73,Withdrawal - Groceries,Store B
+2025-02-26 14:41:23,TXN000671,ACC005,Interest,Salary,7661.85,188676.27,Interest - Salary,
+2025-04-20 14:41:23,TXN000672,ACC005,Deposit,Transportation,3391.26,192067.53,Deposit - Transportation,Store B
+2025-03-21 14:41:23,TXN000673,ACC004,Transfer,Healthcare,704.17,124076.78,Transfer - Healthcare,Online Shop
+2025-03-11 14:41:23,TXN000674,ACC001,Withdrawal,Healthcare,-997.43,158844.08,Withdrawal - Healthcare,
+2025-05-30 14:41:23,TXN000675,ACC005,Withdrawal,Insurance,-423.08,191644.45,Withdrawal - Insurance,
+2025-07-04 14:41:23,TXN000676,ACC001,Transfer,Entertainment,740.98,159585.06,Transfer - Entertainment,Online Shop
+2025-05-16 14:41:23,TXN000677,ACC002,Fee,Healthcare,-1761.88,124209.85,Fee - Healthcare,Online Shop
+2025-05-30 14:41:23,TXN000678,ACC004,Refund,Utilities,961.27,125038.06,Refund - Utilities,Online Shop
+2025-07-12 14:41:23,TXN000679,ACC005,Withdrawal,Transportation,-1480.41,190164.04,Withdrawal - Transportation,
+2025-07-28 14:41:23,TXN000680,ACC001,Interest,Loan,3194.97,162780.03,Interest - Loan,
+2025-03-21 14:41:23,TXN000681,ACC004,Interest,Insurance,1142.53,126180.58,Interest - Insurance,Online Shop
+2025-03-30 14:41:23,TXN000682,ACC005,Payment,Groceries,-105.83,190058.21,Payment - Groceries,
+2025-06-03 14:41:23,TXN000683,ACC002,Payment,Loan,-1045.3,123164.55,Payment - Loan,Direct Deposit
+2025-08-14 14:41:23,TXN000684,ACC002,Interest,Insurance,3452.39,126616.94,Interest - Insurance,
+2025-07-12 14:41:23,TXN000685,ACC004,Withdrawal,Groceries,-191.45,125989.13,Withdrawal - Groceries,
+2025-07-10 14:41:23,TXN000686,ACC004,Transfer,Salary,785.33,126774.45,Transfer - Salary,Online Shop
+2025-05-14 14:41:23,TXN000687,ACC002,Deposit,Entertainment,2637.64,129254.58,Deposit - Entertainment,
+2025-05-09 14:41:23,TXN000688,ACC004,Payment,Salary,-127.81,126646.64,Payment - Salary,Store A
+2025-02-17 14:41:23,TXN000689,ACC005,Fee,Transportation,-1678.0,188380.21,Fee - Transportation,Direct Deposit
+2025-03-24 14:41:23,TXN000690,ACC002,Payment,Shopping,-762.33,128492.25,Payment - Shopping,Store A
+2025-04-06 14:41:23,TXN000691,ACC003,Payment,Entertainment,-1056.92,154547.4,Payment - Entertainment,Online Shop
+2025-04-14 14:41:23,TXN000692,ACC004,Refund,Salary,3694.84,130341.48,Refund - Salary,Store A
+2025-04-07 14:41:23,TXN000693,ACC003,Withdrawal,Groceries,-140.56,154406.85,Withdrawal - Groceries,
+2025-07-17 14:41:23,TXN000694,ACC002,Payment,Healthcare,-1454.5,127037.75,Payment - Healthcare,Bank ATM
+2025-04-16 14:41:23,TXN000695,ACC002,Refund,Groceries,3271.57,130309.32,Refund - Groceries,Store B
+2025-08-05 14:41:23,TXN000696,ACC002,Refund,Insurance,889.53,131198.85,Refund - Insurance,Store A
+2025-03-23 14:41:23,TXN000697,ACC002,Deposit,Groceries,1365.47,132564.33,Deposit - Groceries,Bank ATM
+2025-03-16 14:41:23,TXN000698,ACC005,Fee,Salary,-1763.09,186617.12,Fee - Salary,
+2025-06-05 14:41:23,TXN000699,ACC001,Withdrawal,Investment,-1232.73,161547.31,Withdrawal - Investment,Bank ATM
+2025-07-04 14:41:23,TXN000700,ACC002,Interest,Shopping,3044.11,135608.44,Interest - Shopping,
+2025-07-01 14:41:23,TXN000701,ACC005,Fee,Loan,-565.82,186051.3,Fee - Loan,
+2025-05-21 14:41:23,TXN000702,ACC004,Refund,Insurance,437.33,130778.81,Refund - Insurance,Store B
+2025-07-20 14:41:23,TXN000703,ACC001,Withdrawal,Loan,-1726.2,159821.1,Withdrawal - Loan,Bank ATM
+2025-07-09 14:41:23,TXN000704,ACC005,Deposit,Groceries,2431.76,188483.06,Deposit - Groceries,Store A
+2025-04-02 14:41:23,TXN000705,ACC005,Interest,Utilities,556.63,189039.69,Interest - Utilities,Direct Deposit
+2025-03-31 14:41:23,TXN000706,ACC001,Interest,Shopping,2658.02,162479.12,Interest - Shopping,Store A
+2025-02-19 14:41:23,TXN000707,ACC005,Payment,Entertainment,-1879.92,187159.77,Payment - Entertainment,Bank ATM
+2025-05-19 14:41:23,TXN000708,ACC005,Interest,Insurance,578.81,187738.58,Interest - Insurance,Bank ATM
+2025-06-18 14:41:23,TXN000709,ACC001,Transfer,Insurance,-332.02,162147.1,Transfer - Insurance,
+2025-08-15 14:41:23,TXN000710,ACC005,Refund,Utilities,2646.83,190385.41,Refund - Utilities,Store B
+2025-02-21 14:41:23,TXN000711,ACC003,Payment,Healthcare,-257.84,154149.01,Payment - Healthcare,Direct Deposit
+2025-06-13 14:41:23,TXN000712,ACC003,Interest,Loan,2175.45,156324.46,Interest - Loan,Online Shop
+2025-02-23 14:41:23,TXN000713,ACC004,Interest,Entertainment,2124.82,132903.63,Interest - Entertainment,
+2025-04-15 14:41:23,TXN000714,ACC002,Transfer,Loan,-328.4,135280.04,Transfer - Loan,Online Shop
+2025-02-17 14:41:23,TXN000715,ACC004,Fee,Groceries,-214.82,132688.81,Fee - Groceries,
+2025-04-24 14:41:23,TXN000716,ACC002,Deposit,Entertainment,2590.88,137870.92,Deposit - Entertainment,
+2025-03-29 14:41:23,TXN000717,ACC005,Fee,Salary,-363.44,190021.98,Fee - Salary,
+2025-08-15 14:41:23,TXN000718,ACC001,Interest,Groceries,2411.18,164558.27,Interest - Groceries,Store A
+2025-07-31 14:41:23,TXN000719,ACC003,Withdrawal,Healthcare,-206.08,156118.39,Withdrawal - Healthcare,Bank ATM
+2025-05-06 14:41:23,TXN000720,ACC005,Fee,Loan,-608.62,189413.36,Fee - Loan,
+2025-08-02 14:41:23,TXN000721,ACC002,Fee,Investment,-906.0,136964.92,Fee - Investment,
+2025-04-06 14:41:23,TXN000722,ACC003,Withdrawal,Salary,-1578.72,154539.67,Withdrawal - Salary,
+2025-06-18 14:41:23,TXN000723,ACC005,Withdrawal,Salary,-751.49,188661.87,Withdrawal - Salary,Store B
+2025-07-25 14:41:23,TXN000724,ACC003,Interest,Shopping,1830.33,156369.99,Interest - Shopping,Direct Deposit
+2025-06-26 14:41:23,TXN000725,ACC005,Deposit,Utilities,4603.97,193265.84,Deposit - Utilities,
+2025-03-26 14:41:23,TXN000726,ACC005,Transfer,Healthcare,-303.67,192962.17,Transfer - Healthcare,
+2025-04-22 14:41:23,TXN000727,ACC004,Refund,Salary,5035.67,137724.48,Refund - Salary,Store A
+2025-04-10 14:41:23,TXN000728,ACC003,Transfer,Utilities,-888.5,155481.49,Transfer - Utilities,
+2025-03-22 14:41:23,TXN000729,ACC003,Fee,Investment,-1933.81,153547.68,Fee - Investment,Store B
+2025-05-22 14:41:23,TXN000730,ACC004,Fee,Investment,-1798.22,135926.26,Fee - Investment,
+2025-04-15 14:41:23,TXN000731,ACC001,Transfer,Utilities,-670.3,163887.98,Transfer - Utilities,
+2025-02-24 14:41:23,TXN000732,ACC002,Interest,Healthcare,2120.89,139085.81,Interest - Healthcare,Direct Deposit
+2025-08-14 14:41:23,TXN000733,ACC003,Withdrawal,Transportation,-231.37,153316.31,Withdrawal - Transportation,Online Shop
+2025-07-28 14:41:23,TXN000734,ACC005,Withdrawal,Investment,-662.05,192300.12,Withdrawal - Investment,Direct Deposit
+2025-06-09 14:41:23,TXN000735,ACC002,Fee,Entertainment,-1023.05,138062.76,Fee - Entertainment,
+2025-06-16 14:41:23,TXN000736,ACC003,Withdrawal,Entertainment,-445.39,152870.92,Withdrawal - Entertainment,Direct Deposit
+2025-05-17 14:41:23,TXN000737,ACC002,Interest,Utilities,687.4,138750.17,Interest - Utilities,
+2025-04-12 14:41:23,TXN000738,ACC005,Deposit,Loan,4794.17,197094.28,Deposit - Loan,
+2025-05-13 14:41:23,TXN000739,ACC005,Transfer,Investment,-541.72,196552.56,Transfer - Investment,
+2025-04-08 14:41:23,TXN000740,ACC003,Payment,Entertainment,-1512.83,151358.09,Payment - Entertainment,Direct Deposit
+2025-04-30 14:41:23,TXN000741,ACC004,Refund,Salary,4968.58,140894.85,Refund - Salary,Store B
+2025-04-21 14:41:23,TXN000742,ACC001,Fee,Loan,-947.14,162940.84,Fee - Loan,Store A
+2025-02-25 14:41:23,TXN000743,ACC002,Payment,Insurance,-244.64,138505.53,Payment - Insurance,
+2025-06-30 14:41:23,TXN000744,ACC005,Transfer,Entertainment,-524.21,196028.35,Transfer - Entertainment,Online Shop
+2025-06-30 14:41:23,TXN000745,ACC004,Payment,Entertainment,-867.23,140027.61,Payment - Entertainment,
+2025-05-15 14:41:23,TXN000746,ACC004,Transfer,Investment,614.27,140641.88,Transfer - Investment,
+2025-02-22 14:41:23,TXN000747,ACC002,Interest,Utilities,3632.0,142137.52,Interest - Utilities,
+2025-03-27 14:41:23,TXN000748,ACC004,Interest,Shopping,1060.71,141702.59,Interest - Shopping,
+2025-07-09 14:41:23,TXN000749,ACC004,Interest,Salary,5497.99,147200.58,Interest - Salary,
+2025-03-08 14:41:23,TXN000750,ACC005,Refund,Healthcare,3948.13,199976.48,Refund - Healthcare,Direct Deposit
+2025-03-24 14:41:23,TXN000751,ACC001,Payment,Utilities,-124.01,162816.82,Payment - Utilities,
+2025-04-17 14:41:23,TXN000752,ACC001,Payment,Healthcare,-556.55,162260.27,Payment - Healthcare,Direct Deposit
+2025-06-12 14:41:23,TXN000753,ACC003,Deposit,Shopping,694.06,152052.15,Deposit - Shopping,
+2025-03-14 14:41:23,TXN000754,ACC002,Refund,Insurance,3284.34,145421.86,Refund - Insurance,Online Shop
+2025-05-18 14:41:23,TXN000755,ACC003,Fee,Loan,-1000.61,151051.54,Fee - Loan,
+2025-07-27 14:41:23,TXN000756,ACC004,Refund,Transportation,2372.39,149572.97,Refund - Transportation,
+2025-07-05 14:41:23,TXN000757,ACC003,Payment,Insurance,-439.56,150611.98,Payment - Insurance,Store B
+2025-05-21 14:41:23,TXN000758,ACC002,Transfer,Healthcare,-739.39,144682.47,Transfer - Healthcare,Bank ATM
+2025-06-08 14:41:23,TXN000759,ACC004,Interest,Healthcare,3764.69,153337.66,Interest - Healthcare,Bank ATM
+2025-05-03 14:41:23,TXN000760,ACC002,Withdrawal,Salary,-293.83,144388.65,Withdrawal - Salary,Online Shop
+2025-02-18 14:41:23,TXN000761,ACC001,Withdrawal,Groceries,-73.89,162186.39,Withdrawal - Groceries,
+2025-04-17 14:41:23,TXN000762,ACC005,Deposit,Salary,5619.91,205596.39,Deposit - Salary,
+2025-07-21 14:41:23,TXN000763,ACC003,Refund,Groceries,513.13,151125.1,Refund - Groceries,
+2025-05-09 14:41:23,TXN000764,ACC003,Withdrawal,Entertainment,-1488.31,149636.8,Withdrawal - Entertainment,Store B
+2025-07-14 14:41:23,TXN000765,ACC005,Interest,Groceries,240.0,205836.39,Interest - Groceries,Online Shop
+2025-04-17 14:41:23,TXN000766,ACC004,Interest,Loan,4680.8,158018.46,Interest - Loan,Store B
+2025-02-19 14:41:23,TXN000767,ACC005,Withdrawal,Insurance,-352.42,205483.97,Withdrawal - Insurance,Direct Deposit
+2025-04-27 14:41:23,TXN000768,ACC005,Fee,Loan,-653.84,204830.14,Fee - Loan,Direct Deposit
+2025-06-19 14:41:23,TXN000769,ACC001,Payment,Transportation,-763.28,161423.11,Payment - Transportation,Online Shop
+2025-08-14 14:41:23,TXN000770,ACC001,Refund,Groceries,1785.04,163208.14,Refund - Groceries,Store A
+2025-02-21 14:41:23,TXN000771,ACC004,Interest,Investment,1568.09,159586.55,Interest - Investment,
+2025-06-03 14:41:23,TXN000772,ACC005,Withdrawal,Salary,-1119.01,203711.12,Withdrawal - Salary,Direct Deposit
+2025-04-27 14:41:23,TXN000773,ACC004,Withdrawal,Groceries,-211.5,159375.05,Withdrawal - Groceries,
+2025-06-21 14:41:23,TXN000774,ACC003,Deposit,Shopping,3164.08,152800.88,Deposit - Shopping,Direct Deposit
+2025-02-20 14:41:23,TXN000775,ACC003,Transfer,Loan,-471.61,152329.27,Transfer - Loan,
+2025-07-01 14:41:23,TXN000776,ACC002,Transfer,Utilities,-655.96,143732.69,Transfer - Utilities,Direct Deposit
+2025-04-13 14:41:23,TXN000777,ACC002,Transfer,Salary,144.67,143877.36,Transfer - Salary,Store B
+2025-07-21 14:41:23,TXN000778,ACC003,Transfer,Groceries,-754.4,151574.87,Transfer - Groceries,Store B
+2025-08-13 14:41:23,TXN000779,ACC004,Withdrawal,Healthcare,-869.47,158505.58,Withdrawal - Healthcare,
+2025-04-11 14:41:23,TXN000780,ACC003,Payment,Salary,-693.98,150880.88,Payment - Salary,
+2025-07-10 14:41:23,TXN000781,ACC001,Transfer,Shopping,588.87,163797.02,Transfer - Shopping,Online Shop
+2025-05-11 14:41:23,TXN000782,ACC001,Deposit,Entertainment,1985.51,165782.53,Deposit - Entertainment,
+2025-06-14 14:41:23,TXN000783,ACC001,Withdrawal,Investment,-1483.88,164298.65,Withdrawal - Investment,
+2025-06-24 14:41:23,TXN000784,ACC004,Payment,Transportation,-1875.62,156629.96,Payment - Transportation,
+2025-08-06 14:41:23,TXN000785,ACC005,Refund,Utilities,1341.23,205052.35,Refund - Utilities,Store B
+2025-05-16 14:41:23,TXN000786,ACC001,Interest,Entertainment,4869.04,169167.69,Interest - Entertainment,Bank ATM
+2025-05-25 14:41:23,TXN000787,ACC001,Withdrawal,Transportation,-1190.16,167977.53,Withdrawal - Transportation,Store B
+2025-08-14 14:41:23,TXN000788,ACC001,Refund,Investment,3473.19,171450.72,Refund - Investment,Store A
+2025-06-14 14:41:23,TXN000789,ACC002,Payment,Utilities,-235.37,143641.99,Payment - Utilities,
+2025-03-09 14:41:23,TXN000790,ACC001,Deposit,Healthcare,3258.42,174709.14,Deposit - Healthcare,
+2025-07-20 14:41:23,TXN000791,ACC002,Payment,Entertainment,-667.64,142974.35,Payment - Entertainment,
+2025-05-20 14:41:23,TXN000792,ACC004,Fee,Entertainment,-91.64,156538.32,Fee - Entertainment,
+2025-07-13 14:41:23,TXN000793,ACC003,Deposit,Investment,3562.47,154443.35,Deposit - Investment,Direct Deposit
+2025-02-19 14:41:23,TXN000794,ACC004,Withdrawal,Insurance,-239.07,156299.25,Withdrawal - Insurance,
+2025-06-07 14:41:23,TXN000795,ACC005,Interest,Loan,885.68,205938.04,Interest - Loan,Bank ATM
+2025-06-02 14:41:23,TXN000796,ACC003,Refund,Healthcare,2324.99,156768.34,Refund - Healthcare,
+2025-04-09 14:41:23,TXN000797,ACC004,Fee,Groceries,-204.93,156094.32,Fee - Groceries,Direct Deposit
+2025-06-16 14:41:23,TXN000798,ACC003,Fee,Utilities,-315.58,156452.76,Fee - Utilities,Direct Deposit
+2025-02-23 14:41:23,TXN000799,ACC004,Interest,Loan,855.24,156949.56,Interest - Loan,Bank ATM
+2025-03-05 14:41:23,TXN000800,ACC003,Deposit,Utilities,2663.68,159116.44,Deposit - Utilities,Store B
